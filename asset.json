@@ -1,14 +1,14 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.5.1/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.6.1/asset.schema.json",
   "schema": 1,
   "name": "human-head",
   "title": "Human head",
-  "description": "An adjustable adult head on a full body for Blender. Its age, proportions, expression and every part can be changed.",
-  "version": "1.2.0",
+  "description": "An adjustable adult for Blender, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed.",
+  "version": "1.3.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/human-head",
-  "tags": ["adult", "bust", "character", "face", "head", "human", "person", "portrait"],
+  "tags": ["adult", "body", "bust", "character", "face", "head", "human", "person", "portrait"],
   "thumbnail": "images/thumbnail.jpg",
   "blender": {"tested": "5.3"},
   "dependencies": {
@@ -16,9 +16,9 @@
       "StoryUniverseStudio/eye-materials": "1.0.0",
       "StoryUniverseStudio/eyebrow": "1.0.0",
       "StoryUniverseStudio/eyelash": "1.0.0",
-      "StoryUniverseStudio/face-detail": "1.1.0",
+      "StoryUniverseStudio/face-detail": "1.2.0",
       "StoryUniverseStudio/hair": "1.0.0",
-      "StoryUniverseStudio/human-body": "1.2.0",
+      "StoryUniverseStudio/human-body": "1.3.0",
       "StoryUniverseStudio/human-eye": "1.0.0",
       "StoryUniverseStudio/mouth-tissue": "1.0.0",
       "StoryUniverseStudio/short-hair": "1.0.0",
@@ -27,13 +27,13 @@
       "StoryUniverseStudio/tongue": "1.1.0"
     },
     "build": {
-      "StoryUniverseStudio/asset-format": "1.5.1",
+      "StoryUniverseStudio/asset-format": "1.6.1",
       "StoryUniverseStudio/eye-materials": "1.0.0",
       "StoryUniverseStudio/eyebrow": "1.0.0",
       "StoryUniverseStudio/eyelash": "1.0.0",
-      "StoryUniverseStudio/face-detail": "1.1.0",
+      "StoryUniverseStudio/face-detail": "1.2.0",
       "StoryUniverseStudio/hair": "1.0.0",
-      "StoryUniverseStudio/human-body": "1.2.0",
+      "StoryUniverseStudio/human-body": "1.3.0",
       "StoryUniverseStudio/human-eye": "1.0.0",
       "StoryUniverseStudio/mouth-tissue": "1.0.0",
       "StoryUniverseStudio/short-hair": "1.0.0",
@@ -50,14 +50,32 @@
         "kind": "collection",
         "file": "Human head.blend",
         "settings": [
-          {"name": "Detail", "type": "integer", "default": 2, "min": 1, "max": 3, "description": "1 Hero, 2 Standard, 3 Background"},
+          {
+            "name": "Detail",
+            "type": "integer",
+            "default": 2,
+            "min": 1,
+            "max": 3,
+            "choices": ["Hero", "Standard", "Background"],
+            "description": "Hero for close-ups, Standard for a few metres away, Background for filling a scene. 1 Hero, 2 Standard, 3 Background"
+          },
           {
             "name": "Bust only",
             "type": "integer",
             "default": 0,
             "min": 0,
             "max": 1,
-            "description": "1 leaves out everything below the shoulders"
+            "choices": ["Off", "On"],
+            "description": "1 leaves out everything below the shoulders. 0 off, 1 on"
+          },
+          {
+            "name": "Fitting mesh",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "choices": ["Off", "On"],
+            "description": "1 shows the plain surface that clothes and rigs are fitted to. It ignores expressions and detail. 0 off, 1 on"
           },
           {
             "name": "Sex",
@@ -68,7 +86,195 @@
             "max": 1.0,
             "description": "Person. 0 is female, 1 is male, by average proportions"
           },
-          {"name": "Age", "type": "number", "default": 30.0, "min": 25.0, "max": 90.0, "description": "Person. In years"},
+          {"name": "Age", "type": "number", "default": 30.0, "min": 18.0, "max": 100.0, "description": "Person. In years"},
+          {
+            "name": "Height",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 2.0,
+            "description": "Person. Standing, as a young adult. People get shorter with age. 0 is the average for the sex, and anything else stays between 1.45 and 2 metres"
+          },
+          {
+            "name": "Body fat",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Build. Lean to heavy"
+          },
+          {
+            "name": "Muscle",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Build. Slight to strong"
+          },
+          {
+            "name": "Build in the face",
+            "type": "number",
+            "unit": "factor",
+            "default": 1.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Build. How much the face fills out or thins with body fat. 0 keeps the face as it is"
+          },
+          {
+            "name": "Proportions",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Build. Uneven to classical"
+          },
+          {
+            "name": "African",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.33333,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Ancestry. Its share, against the other two"
+          },
+          {
+            "name": "Asian",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.33333,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Ancestry. Its share, against the other two"
+          },
+          {
+            "name": "European",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.33333,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Ancestry. Its share, against the other two"
+          },
+          {
+            "name": "Ancestry in the face",
+            "type": "number",
+            "unit": "factor",
+            "default": 1.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Ancestry. 0 keeps the face as it is and changes only the body"
+          },
+          {"name": "Shoulder width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Torso"},
+          {
+            "name": "Chest",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Torso. Distance round it"
+          },
+          {
+            "name": "Underbust",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Torso. Distance round the ribs"
+          },
+          {
+            "name": "Waist",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Torso. Distance round it"
+          },
+          {
+            "name": "Belly",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Torso. Toned to rounded"
+          },
+          {
+            "name": "Hips",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Torso. Distance round them"
+          },
+          {"name": "Bottom", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Torso"},
+          {"name": "Torso length", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Torso"},
+          {
+            "name": "Bust size",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Bust. Women only"
+          },
+          {
+            "name": "Bust firmness",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Bust. Women only"
+          },
+          {"name": "Bust height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Bust"},
+          {"name": "Arm length", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Limbs"},
+          {"name": "Leg length", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Limbs"},
+          {
+            "name": "Upper arm",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Limbs. Distance round it"
+          },
+          {
+            "name": "Forearm",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Limbs. Distance round it"
+          },
+          {
+            "name": "Thigh",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Limbs. Distance round it"
+          },
+          {
+            "name": "Calf",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Limbs. Distance round it"
+          },
+          {"name": "Hand size", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Limbs"},
+          {"name": "Foot size", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Limbs"},
           {
             "name": "Blink left",
             "type": "number",

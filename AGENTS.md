@@ -1,6 +1,6 @@
 # Human head: notes for AI agents
 
-An adjustable adult head on a full body for Blender. Its age, proportions, expression and every part can be changed. `README.md` explains it to people.
+An adjustable adult for Blender, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed. `README.md` explains it to people.
 
 **Read the [shared guide](https://github.com/StoryUniverseStudio/asset-format/blob/main/AGENT_GUIDE.md) first.** It covers getting, linking, changing and releasing any of our assets. This file covers only what is special about this one.
 
@@ -16,16 +16,18 @@ An adjustable adult head on a full body for Blender. Its age, proportions, expre
 
 - **Origin:** the **Human head** empty is on the floor between the feet. The front faces -Y.
 - **Pieces:** `Human head, <part>`, such as `Human head, body`, `Human head, left eye` and `Human head, hair`.
+- **For clothes and rigs,** set Fitting mesh to 1 and read `Human head, fitting mesh`. While it is 0, Blender does not evaluate it. Its layout is in the `human-body` repository, in `specification/hm08-fit-1.json`.
+- **Height 0** means the average for the sex, with no loss of height with age. Any other value is kept between 1.45 and 2 m.
 - **Left and right** are the person's own.
 - **Several people** can share one file. Link the collection more than once and make each a library override. Each keeps its own settings.
 
 ## Known traps
 
 - **Detail numbers:** the empty uses 1, 2 and 3, but the parts' own menus count from 2. So the recipe has `=detail+1`.
-- **Hero is slow,** at about a second for each change. Work in Standard.
+- **Hero is slow,** at about a second for each change with Bust only, and about three for the whole body. Work in Standard.
 - **Eye positions** are read from properties on the Human body object. If that mesh changes, compile again.
 - **On a Mac,** turn off MetalRT in the Cycles settings for close-ups. It can draw dots at the tips of hairs.
 
 ## Change it
 
-Edit `Human head.json`, then follow the shared guide. Check a blink, a smile, a frown, raised brows, an open jaw and the sounds in the readme, at ages 25 and 90, for both sexes.
+Edit `Human head.json`, then follow the shared guide. Check a blink, a smile, a frown, raised brows, an open jaw and the sounds in the readme, at ages 18 and 100, for both sexes, with lean and heavy builds and each ancestry.

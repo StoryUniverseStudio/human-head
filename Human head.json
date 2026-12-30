@@ -2,6 +2,20 @@
   "recipe": 1,
   "name": "Human head",
   "size": 0.1,
+  "uses": {
+    "eye-materials": "github:StoryUniverseStudio/eye-materials",
+    "eyebrow": "github:StoryUniverseStudio/eyebrow",
+    "eyelash": "github:StoryUniverseStudio/eyelash",
+    "face-detail": "github:StoryUniverseStudio/face-detail",
+    "hair": "github:StoryUniverseStudio/hair",
+    "human-body": "github:StoryUniverseStudio/human-body",
+    "human-eye": "github:StoryUniverseStudio/human-eye",
+    "mouth-tissue": "github:StoryUniverseStudio/mouth-tissue",
+    "short-hair": "github:StoryUniverseStudio/short-hair",
+    "skin": "github:StoryUniverseStudio/skin",
+    "teeth": "github:StoryUniverseStudio/teeth",
+    "tongue": "github:StoryUniverseStudio/tongue"
+  },
   "controls": [
     {
       "name": "Detail",
@@ -9,7 +23,24 @@
       "default": 2,
       "min": 1,
       "max": 3,
-      "about": "1 Hero, 2 Standard, 3 Background"
+      "about": "Hero for close-ups, Standard for a few metres away, Background for filling a scene",
+      "choices": [
+        {
+          "value": 1,
+          "name": "Hero",
+          "id": "hero"
+        },
+        {
+          "value": 2,
+          "name": "Standard",
+          "id": "standard"
+        },
+        {
+          "value": 3,
+          "name": "Background",
+          "id": "background"
+        }
+      ]
     },
     {
       "name": "Bust only",
@@ -17,7 +48,17 @@
       "default": 0,
       "min": 0,
       "max": 1,
-      "about": "1 leaves out everything below the shoulders"
+      "about": "1 leaves out everything below the shoulders",
+      "on_off": true
+    },
+    {
+      "name": "Fitting mesh",
+      "as": "fitting_mesh",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "on_off": true,
+      "about": "1 shows the plain surface that clothes and rigs are fitted to. It ignores expressions and detail"
     },
     {
       "name": "Sex",
@@ -34,9 +75,281 @@
       "as": "age",
       "group": "Person",
       "default": 30.0,
-      "min": 25,
-      "max": 90,
+      "min": 18,
+      "max": 100,
       "about": "In years"
+    },
+    {
+      "name": "Height",
+      "as": "adult_height",
+      "group": "Person",
+      "default": 0.0,
+      "min": 0,
+      "max": 2.0,
+      "unit": "m",
+      "about": "Standing, as a young adult. People get shorter with age. 0 is the average for the sex, and anything else stays between 1.45 and 2 metres"
+    },
+    {
+      "name": "Body fat",
+      "as": "body_fat",
+      "group": "Build",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Lean to heavy"
+    },
+    {
+      "name": "Muscle",
+      "as": "muscle",
+      "group": "Build",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Slight to strong"
+    },
+    {
+      "name": "Build in the face",
+      "as": "build_in_face",
+      "group": "Build",
+      "default": 1.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "How much the face fills out or thins with body fat. 0 keeps the face as it is"
+    },
+    {
+      "name": "Proportions",
+      "as": "proportions",
+      "group": "Build",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Uneven to classical"
+    },
+    {
+      "name": "African",
+      "as": "african_share",
+      "group": "Ancestry",
+      "default": 0.3333333333333333,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Its share, against the other two"
+    },
+    {
+      "name": "Asian",
+      "as": "asian_share",
+      "group": "Ancestry",
+      "default": 0.3333333333333333,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Its share, against the other two"
+    },
+    {
+      "name": "European",
+      "as": "european_share",
+      "group": "Ancestry",
+      "default": 0.3333333333333333,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Its share, against the other two"
+    },
+    {
+      "name": "Ancestry in the face",
+      "as": "ancestry_in_face",
+      "group": "Ancestry",
+      "default": 1.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "0 keeps the face as it is and changes only the body"
+    },
+    {
+      "name": "Shoulder width",
+      "as": "shoulder_width",
+      "group": "Torso",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Chest",
+      "as": "chest",
+      "group": "Torso",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Distance round it"
+    },
+    {
+      "name": "Underbust",
+      "as": "underbust",
+      "group": "Torso",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Distance round the ribs"
+    },
+    {
+      "name": "Waist",
+      "as": "waist",
+      "group": "Torso",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Distance round it"
+    },
+    {
+      "name": "Belly",
+      "as": "belly",
+      "group": "Torso",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Toned to rounded"
+    },
+    {
+      "name": "Hips",
+      "as": "hips",
+      "group": "Torso",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Distance round them"
+    },
+    {
+      "name": "Bottom",
+      "as": "bottom",
+      "group": "Torso",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Torso length",
+      "as": "torso_length",
+      "group": "Torso",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Bust size",
+      "as": "bust_size",
+      "group": "Bust",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Women only"
+    },
+    {
+      "name": "Bust firmness",
+      "as": "bust_firmness",
+      "group": "Bust",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Women only"
+    },
+    {
+      "name": "Bust height",
+      "as": "bust_height",
+      "group": "Bust",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Arm length",
+      "as": "arm_length",
+      "group": "Limbs",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Leg length",
+      "as": "leg_length",
+      "group": "Limbs",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Upper arm",
+      "as": "upper_arm",
+      "group": "Limbs",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Distance round it"
+    },
+    {
+      "name": "Forearm",
+      "as": "forearm",
+      "group": "Limbs",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Distance round it"
+    },
+    {
+      "name": "Thigh",
+      "as": "thigh",
+      "group": "Limbs",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Distance round it"
+    },
+    {
+      "name": "Calf",
+      "as": "calf",
+      "group": "Limbs",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Distance round it"
+    },
+    {
+      "name": "Hand size",
+      "as": "hand_size",
+      "group": "Limbs",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Foot size",
+      "as": "foot_size",
+      "group": "Limbs",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
     },
     {
       "name": "Blink left",
@@ -1349,16 +1662,161 @@
       "object": "Human body",
       "property": "Eye, Eye bags -",
       "index": 2
+    },
+    "height_female_young": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Height, female young",
+      "index": 0
+    },
+    "height_female_old": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Height, female old",
+      "index": 0
+    },
+    "height_male_young": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Height, male young",
+      "index": 0
+    },
+    "height_male_old": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Height, male old",
+      "index": 0
+    },
+    "height_stature_more": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Height, Stature +",
+      "index": 0
+    },
+    "eye_stature_more_x": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Stature +",
+      "index": 0
+    },
+    "eye_stature_more_y": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Stature +",
+      "index": 1
+    },
+    "eye_stature_more_z": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Stature +",
+      "index": 2
+    },
+    "height_stature_less": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Height, Stature -",
+      "index": 0
+    },
+    "eye_stature_less_x": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Stature -",
+      "index": 0
+    },
+    "eye_stature_less_y": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Stature -",
+      "index": 1
+    },
+    "eye_stature_less_z": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Stature -",
+      "index": 2
+    },
+    "height_leg_length_more": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Height, Leg length +",
+      "index": 0
+    },
+    "eye_leg_length_more_z": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Leg length +",
+      "index": 2
+    },
+    "height_leg_length_less": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Height, Leg length -",
+      "index": 0
+    },
+    "eye_leg_length_less_z": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Leg length -",
+      "index": 2
+    },
+    "height_torso_length_more": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Height, Torso length +",
+      "index": 0
+    },
+    "eye_torso_length_more_z": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Torso length +",
+      "index": 2
+    },
+    "height_torso_length_less": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Height, Torso length -",
+      "index": 0
+    },
+    "eye_torso_length_less_z": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Torso length -",
+      "index": 2
+    },
+    "height_head_height_more": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Height, Head height +",
+      "index": 0
+    },
+    "height_head_height_less": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Height, Head height -",
+      "index": 0
     }
   },
   "worked_out": {
-    "old": "=(age-25)/65",
+    "old": "=max(0,(age-25)/65)",
+    "usual_height": "=(1-sex)*height_female_young+sex*height_male_young+max(leg_length,0)*height_leg_length_more+max(-leg_length,0)*height_leg_length_less+max(head_height,0)*height_head_height_more+max(-head_height,0)*height_head_height_less",
+    "torso_change": "=max(torso_length,0)*height_torso_length_more+max(-torso_length,0)*height_torso_length_less",
+    "lost": "=(0.08*(1-sex)+0.05*sex)*((min(age,85)-30)/50)*((min(age,85)-30)/50) if min(adult_height*1000,age-30)>0 else 0",
+    "lost_already": "=old*((1-sex)*(height_female_young-height_female_old)+sex*(height_male_young-height_male_old))",
+    "shrunk": "=max(0,lost-lost_already)",
+    "taller": "=min(max(adult_height,1.45),2)-usual_height-torso_change-0.5*shrunk if adult_height>0 else 0",
+    "stature": "=min(1,max(-1,taller/height_stature_more if taller>0 else -taller/height_stature_less))",
+    "torso_now": "=torso_change-0.5*shrunk",
+    "torso": "=max(-3,torso_now/height_torso_length_more if torso_now>0 else -torso_now/height_torso_length_less)",
+    "body_eye_z": "=max(stature,0)*eye_stature_more_z+max(-stature,0)*eye_stature_less_z+max(leg_length,0)*eye_leg_length_more_z+max(-leg_length,0)*eye_leg_length_less_z+max(torso,0)*eye_torso_length_more_z+max(-torso,0)*eye_torso_length_less_z",
+    "full": "=min(1,max(-1,fullness+build_in_face*(0.6*max(body_fat,0)-0.35*max(-body_fat,0))))",
     "eye_base_x": "=(1-sex)*((1-old)*eye_female_young_x+old*eye_female_old_x)+sex*((1-old)*eye_male_young_x+old*eye_male_old_x)",
-    "eye_x": "=eye_base_x+max(head_width,0)*head_width_more_x+max(-head_width,0)*head_width_less_x+max(-eye_bags,0)*eye_bags_less_x+eye_spacing/2",
+    "body_eye_x": "=max(stature,0)*eye_stature_more_x+max(-stature,0)*eye_stature_less_x",
+    "eye_x": "=eye_base_x+max(head_width,0)*head_width_more_x+max(-head_width,0)*head_width_less_x+max(-eye_bags,0)*eye_bags_less_x+eye_spacing/2+body_eye_x",
     "eye_base_y": "=(1-sex)*((1-old)*eye_female_young_y+old*eye_female_old_y)+sex*((1-old)*eye_male_young_y+old*eye_male_old_y)",
-    "eye_y": "=eye_base_y+max(head_width,0)*head_width_more_y+max(-head_width,0)*head_width_less_y+max(head_depth,0)*head_depth_more_y+max(-head_depth,0)*head_depth_less_y+max(-eye_bags,0)*eye_bags_less_y",
+    "body_eye_y": "=max(stature,0)*eye_stature_more_y+max(-stature,0)*eye_stature_less_y",
+    "eye_y": "=eye_base_y+max(head_width,0)*head_width_more_y+max(-head_width,0)*head_width_less_y+max(head_depth,0)*head_depth_more_y+max(-head_depth,0)*head_depth_less_y+max(-eye_bags,0)*eye_bags_less_y+body_eye_y",
     "eye_base_z": "=(1-sex)*((1-old)*eye_female_young_z+old*eye_female_old_z)+sex*((1-old)*eye_male_young_z+old*eye_male_old_z)",
-    "eye_z": "=eye_base_z+max(head_width,0)*head_width_more_z+max(-head_width,0)*head_width_less_z+max(head_height,0)*head_height_more_z+max(-head_height,0)*head_height_less_z+max(-eye_bags,0)*eye_bags_less_z"
+    "eye_z": "=eye_base_z+max(head_width,0)*head_width_more_z+max(-head_width,0)*head_width_less_z+max(head_height,0)*head_height_more_z+max(-head_height,0)*head_height_less_z+max(-eye_bags,0)*eye_bags_less_z+body_eye_z"
   },
   "parts": {
     "Human body": "human-body/Human body",
@@ -1409,7 +1867,7 @@
         "Head width": "=head_width",
         "Head height": "=head_height",
         "Head depth": "=head_depth",
-        "Fullness": "=fullness",
+        "Fullness": "=full",
         "Oval": "=oval",
         "Round": "=round",
         "Square": "=square",
@@ -1486,7 +1944,34 @@
         "Funnel": "=funnel",
         "Wide lips": "=wide_lips",
         "Press lips": "=press_lips",
-        "Lower lip in": "=lower_lip_in"
+        "Lower lip in": "=lower_lip_in",
+        "Stature": "=stature",
+        "Torso length": "=torso",
+        "Body fat": "=body_fat",
+        "Muscle": "=muscle",
+        "Proportions": "=proportions",
+        "African": "=african_share",
+        "Asian": "=asian_share",
+        "European": "=european_share",
+        "Ancestry in the face": "=ancestry_in_face",
+        "Shoulder width": "=shoulder_width",
+        "Chest": "=chest",
+        "Underbust": "=underbust",
+        "Waist": "=waist",
+        "Belly": "=belly",
+        "Hips": "=hips",
+        "Bottom": "=bottom",
+        "Bust height": "=bust_height",
+        "Arm length": "=arm_length",
+        "Leg length": "=leg_length",
+        "Upper arm": "=upper_arm",
+        "Forearm": "=forearm",
+        "Thigh": "=thigh",
+        "Calf": "=calf",
+        "Hand size": "=hand_size",
+        "Foot size": "=foot_size",
+        "Bust size": "=bust_size",
+        "Bust firmness": "=bust_firmness"
       },
       "materials": {
         "Skin": "Skin"
@@ -1518,6 +2003,134 @@
         "Blemishes": "=blemishes"
       },
       "open": true
+    },
+    {
+      "name": "fitting mesh",
+      "part": "Human body",
+      "mesh": {
+        "from": "human-body/Human body",
+        "object": "Human body"
+      },
+      "settings": {
+        "Fitting mesh": 1,
+        "Sex": "=sex",
+        "Age": "=age",
+        "Eye spacing": "=eye_spacing",
+        "Eye diameter": "=eye_diameter",
+        "Head width": "=head_width",
+        "Head height": "=head_height",
+        "Head depth": "=head_depth",
+        "Fullness": "=full",
+        "Oval": "=oval",
+        "Round": "=round",
+        "Square": "=square",
+        "Rectangular": "=rectangular",
+        "Triangular": "=triangular",
+        "Inverted triangular": "=inverted_triangular",
+        "Diamond": "=diamond",
+        "Forehead height": "=forehead_height",
+        "Forehead slope": "=forehead_slope",
+        "Temples": "=temples",
+        "Brow height": "=brow_height",
+        "Brow angle": "=brow_angle",
+        "Brow ridge": "=brow_ridge",
+        "Eye width": "=eye_width",
+        "Eye opening": "=eye_opening",
+        "Outer corner": "=outer_corner",
+        "Inner corner": "=inner_corner",
+        "Lid fold height": "=lid_fold_height",
+        "Lid fold depth": "=lid_fold_depth",
+        "Lid fold angle": "=lid_fold_angle",
+        "Inner fold": "=inner_fold",
+        "Eye bags": "=eye_bags",
+        "Nose length": "=nose_length",
+        "Nose width": "=nose_width",
+        "Nose depth": "=nose_depth",
+        "Bridge width": "=bridge_width",
+        "Middle width": "=middle_width",
+        "Bridge height": "=bridge_height",
+        "Nose hump": "=nose_hump",
+        "Nose curve": "=nose_curve",
+        "Tip width": "=tip_width",
+        "Tip height": "=tip_height",
+        "Nose base": "=nose_base",
+        "Nostril width": "=nostril_width",
+        "Nostril flare": "=nostril_flare",
+        "Nostril angle": "=nostril_angle",
+        "Cheekbones": "=cheekbones",
+        "Cheek fullness": "=cheek_fullness",
+        "Inner cheeks": "=inner_cheeks",
+        "Cheek height": "=cheek_height",
+        "Laugh lines": "=laugh_lines",
+        "Mouth width": "=mouth_width",
+        "Mouth height": "=mouth_height",
+        "Mouth forward": "=mouth_forward",
+        "Mouth corners": "=mouth_corners",
+        "Upper lip fullness": "=upper_lip_fullness",
+        "Lower lip fullness": "=lower_lip_fullness",
+        "Upper lip height": "=upper_lip_height",
+        "Lower lip height": "=lower_lip_height",
+        "Cupid's bow": "=cupid_s_bow",
+        "Philtrum": "=philtrum",
+        "Chin height": "=chin_height",
+        "Chin width": "=chin_width",
+        "Chin forward": "=chin_forward",
+        "Chin cleft": "=chin_cleft",
+        "Jaw width": "=jaw_width",
+        "Jaw length": "=jaw_length",
+        "Underbite": "=underbite",
+        "Ear size": "=ear_size",
+        "Ears out": "=ears_out",
+        "Ear lobes": "=ear_lobes",
+        "Neck width": "=neck_width",
+        "Neck depth": "=neck_depth",
+        "Uneven brows": "=uneven_brows",
+        "Uneven cheeks": "=uneven_cheeks",
+        "Uneven jaw": "=uneven_jaw",
+        "Uneven mouth": "=uneven_mouth",
+        "Uneven nose": "=uneven_nose",
+        "Stature": "=stature",
+        "Torso length": "=torso",
+        "Body fat": "=body_fat",
+        "Muscle": "=muscle",
+        "Proportions": "=proportions",
+        "African": "=african_share",
+        "Asian": "=asian_share",
+        "European": "=european_share",
+        "Ancestry in the face": "=ancestry_in_face",
+        "Shoulder width": "=shoulder_width",
+        "Chest": "=chest",
+        "Underbust": "=underbust",
+        "Waist": "=waist",
+        "Belly": "=belly",
+        "Hips": "=hips",
+        "Bottom": "=bottom",
+        "Bust height": "=bust_height",
+        "Arm length": "=arm_length",
+        "Leg length": "=leg_length",
+        "Upper arm": "=upper_arm",
+        "Forearm": "=forearm",
+        "Thigh": "=thigh",
+        "Calf": "=calf",
+        "Hand size": "=hand_size",
+        "Foot size": "=foot_size",
+        "Bust size": "=bust_size",
+        "Bust firmness": "=bust_firmness"
+      },
+      "properties": {
+        "Tone": "=tone",
+        "Warmth": "=warmth",
+        "Redness": "=redness",
+        "Shine": "=shine",
+        "Pores": "=pores",
+        "Blemishes": "=blemishes",
+        "hm08-fit": 1
+      },
+      "open": true,
+      "show": "=fitting_mesh",
+      "materials": {
+        "Skin": "Skin"
+      }
     },
     {
       "repeat": {

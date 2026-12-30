@@ -1,10 +1,10 @@
 # Human head
 
-An adjustable adult head on a full body for Blender. Its age, proportions, expression and every part can be changed.
+An adjustable adult for Blender, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed.
 
 ![Three invented people with different faces, skin and hair](images/preview.jpg)
 
-- **128 settings:** age, face shape, skin, eyes, hair, expressions and speech
+- **157 settings:** age from 18 to 100, height, build, ancestry, face shape, skin, eyes, hair, expressions and speech
 - **Everything is a separate part** that can be changed or replaced: body, eyes, brows, lashes, teeth, tongue and hair
 - **Three detail levels:** for 4K close-ups, normal shots and backgrounds
 - **CC0:** free for anything, with no credit needed
@@ -34,6 +34,26 @@ They can be mixed, and each side of the face has its own smile and brow.
 ## Age
 
 ![The same face at 30 and at 75](images/age.jpg)
+
+![The same woman at 18, 40, 65 and 95](images/ageing.jpg)
+
+If you set a Height, people also get shorter with age.
+
+## Build and height
+
+The grey bodysuit is only for the pictures. It isn't included.
+
+![A woman and a man, each with four builds](images/builds.jpg)
+
+![One woman at 1.45, 1.70 and 2 metres](images/height.jpg)
+
+Height is in metres, from 1.45 to 2. At 0 it's the average for the sex. Body fat also fills out the face, unless you turn down Build in the face.
+
+## Ancestry
+
+![A woman and a man with an even mix, then African, Asian and European shapes](images/ancestry.jpg)
+
+The three settings are shares, so they can be mixed. They change shape only. Skin, hair and eye colours are separate.
 
 ## Detail levels
 
@@ -72,8 +92,13 @@ They mix with smiles, frowns and raised brows.
 
 | Group | Settings |
 |---|---|
-| General | Detail, Bust only |
-| Person | Sex, Age |
+| General | Detail, Bust only, Fitting mesh |
+| Person | Sex, Age, Height |
+| Build | Body fat, Muscle, Build in the face, Proportions |
+| Ancestry | African, Asian, European, Ancestry in the face |
+| Torso | Shoulder width, Chest, Underbust, Waist, Belly, Hips, Bottom, Torso length |
+| Bust | Bust size, Bust firmness, Bust height |
+| Limbs | Arm length, Leg length, Upper arm, Forearm, Thigh, Calf, Hand size, Foot size |
 | Expression | Blink left, Blink right, Look left, Look up, Smile left, Smile right, Lips apart, Jaw open, Brow up left, Brow up right, Frown, Worry |
 | Speech | Pucker, Funnel, Wide lips, Press lips, Lower lip in, Tongue up, Tongue out |
 | Skin | Tone, Warmth, Redness, Shine, Pores, Blemishes, Skin pattern, Wrinkles, Lip creases |
@@ -90,7 +115,7 @@ They mix with smiles, frowns and raised brows.
 | Ears and neck | Ear size, Ears out, Ear lobes, Neck width, Neck depth |
 | Unevenness | Uneven brows, Uneven cheeks, Uneven jaw, Uneven mouth, Uneven nose |
 
-Most face settings run from -1 to 1, and 0 is average. Left and right are the person's own. The limits and starting values are in [asset.json](asset.json).
+Most face and body settings run from -1 to 1, and 0 is average. Left and right are the person's own. The limits and starting values are in [asset.json](asset.json).
 
 ## What it's made from
 
@@ -109,10 +134,11 @@ Most face settings run from -1 to 1, and 0 is average. Left and right are the pe
 
 ## Limits
 
-- It covers average ancestry and average build only.
+- The average build is slim compared with many real people.
+- With mostly African shapes at about 20, an "f" can press the lower lip slightly into the teeth.
 - It doesn't lip-sync by itself. You set or animate the sounds.
 - There is one hairstyle, straight and short.
-- It has a full body, but only the head has fine detail. There is no rig and there are no clothes.
+- It has a full body, but only the head has fine detail. There is no rig and there are no clothes. Fitting mesh gives a [plain surface](https://github.com/StoryUniverseStudio/human-body#fitting-mesh) for making them, but none have been tried on it yet.
 
 ## Where it comes from
 
@@ -150,6 +176,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.3.0:** adds height, build, ancestry, torso and limb settings, and the fitting mesh. Age now runs from 18 to 100. People made with 1.2.0 stay the same. Uses Human body 1.3.0 and Face detail 1.2.0
 - **1.2.0:** the mouth can speak. Adds Pucker, Funnel, Wide lips, Press lips, Lower lip in, Tongue up and Tongue out. Uses Human body 1.2.0 and Tongue 1.1.0
 - **1.1.0:** brows that move: Brow up left, Brow up right, Frown and Worry. The smile is wider and more natural, so the same Smile value looks different. Uses Human body 1.1.0 and Face detail 1.1.0
 - **1.0.0:** first version
