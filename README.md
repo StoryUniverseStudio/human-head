@@ -1,0 +1,123 @@
+# Human head
+
+An adjustable adult head on a full body for Blender. Its age, proportions, expression and every part can be changed.
+
+![Three invented people with different faces, skin and hair](images/preview.jpg)
+
+- **117 settings:** age, face shape, skin, eyes, hair and expressions
+- **Everything is a separate part** that can be changed or replaced: body, eyes, brows, lashes, teeth, tongue and hair
+- **Three detail levels:** for 4K close-ups, normal shots and backgrounds
+- **CC0:** free for anything, with no credit needed
+
+## Quick start
+
+The parts and materials come from other repositories, so those folders have to sit beside this one. This gets everything, at the right versions:
+
+```
+git clone https://github.com/StoryUniverseStudio/asset-format
+git clone https://github.com/StoryUniverseStudio/human-head
+python3 asset-format/asset_tool.py fetch human-head
+```
+
+Then link or append the **Human head** collection from `Human head.blend`. It has no scripts inside. Select the **Human head** empty and change its custom properties. It's at floor level, under the body.
+
+Made and tested in Blender 5.3 with Cycles. Older versions haven't been tested.
+
+## Expressions
+
+![Blinking, looking aside, smiling and opening the jaw](images/expressions.jpg)
+
+## Age
+
+![The same face at 30 and at 75](images/age.jpg)
+
+## Detail levels
+
+![Hero, Standard and Background versions](images/detail-levels.jpg)
+
+Detail is 1 for Hero, 2 for Standard and 3 for Background. Start with Standard, which is much faster to work with. Background is for distant figures.
+
+![Close-up of the hair, brows and eyes](images/close-up.jpg)
+
+## Settings
+
+| Group | Settings |
+|---|---|
+| General | Detail, Bust only |
+| Person | Sex, Age |
+| Expression | Blink left, Blink right, Look left, Look up, Smile left, Smile right, Lips apart, Jaw open |
+| Skin | Tone, Warmth, Redness, Shine, Pores, Blemishes, Skin pattern, Wrinkles, Lip creases |
+| Eyes | Eye spacing, Eye diameter, Pupil, Eye tone, Eye green, Veins, Eye width, Eye opening, Outer corner, Inner corner, Lid fold height, Lid fold depth, Lid fold angle, Inner fold, Eye bags |
+| Hair | Hair tone, Hair redness, Grey hair, Hair amount, Length on top, Length at the sides, Hair volume, Comb direction, Hairline, Temples hair, Hair clumping, Messy hair |
+| Brows and lashes | Brow hairs, Brow thickness, Brow arch, Lash length |
+| Teeth | Whiteness, Crooked teeth |
+| Head | Head width, Head height, Head depth, Fullness, Oval, Round, Square, Rectangular, Triangular, Inverted triangular, Diamond |
+| Forehead and brows | Forehead height, Forehead slope, Temples, Brow height, Brow angle, Brow ridge |
+| Nose | Nose length, Nose width, Nose depth, Bridge width, Middle width, Bridge height, Nose hump, Nose curve, Tip width, Tip height, Nose base, Nostril width, Nostril flare, Nostril angle |
+| Cheeks | Cheekbones, Cheek fullness, Inner cheeks, Cheek height, Laugh lines |
+| Mouth | Mouth width, Mouth height, Mouth forward, Mouth corners, Upper lip fullness, Lower lip fullness, Upper lip height, Lower lip height, Cupid's bow, Philtrum |
+| Chin and jaw | Chin height, Chin width, Chin forward, Chin cleft, Jaw width, Jaw length, Underbite |
+| Ears and neck | Ear size, Ears out, Ear lobes, Neck width, Neck depth |
+| Unevenness | Uneven brows, Uneven cheeks, Uneven jaw, Uneven mouth, Uneven nose |
+
+Most face settings run from -1 to 1, and 0 is average. Left and right are the person's own. The limits and starting values are in [asset.json](asset.json).
+
+## What it's made from
+
+- [Eye materials](https://github.com/StoryUniverseStudio/eye-materials)
+- [Eyebrow](https://github.com/StoryUniverseStudio/eyebrow)
+- [Eyelash](https://github.com/StoryUniverseStudio/eyelash)
+- [Face detail](https://github.com/StoryUniverseStudio/face-detail)
+- [Hair](https://github.com/StoryUniverseStudio/hair)
+- [Human body](https://github.com/StoryUniverseStudio/human-body)
+- [Human eye](https://github.com/StoryUniverseStudio/human-eye)
+- [Mouth tissue](https://github.com/StoryUniverseStudio/mouth-tissue)
+- [Short hair](https://github.com/StoryUniverseStudio/short-hair)
+- [Skin](https://github.com/StoryUniverseStudio/skin)
+- [Teeth](https://github.com/StoryUniverseStudio/teeth)
+- [Tongue](https://github.com/StoryUniverseStudio/tongue)
+
+## Limits
+
+- It covers average ancestry and average build only.
+- The smile is a little stiff, and the brows don't move with expressions.
+- There is one hairstyle, straight and short.
+- It has a full body, but only the head has fine detail. There is no rig and there are no clothes.
+
+## Where it comes from
+
+The body, teeth and tongue started from MakeHuman's CC0 files. The rest was made for this. The faces in the pictures are invented and aren't based on real people.
+
+The credits are in the parts: [Human body](https://github.com/StoryUniverseStudio/human-body), [Teeth](https://github.com/StoryUniverseStudio/teeth) and [Tongue](https://github.com/StoryUniverseStudio/tongue). This isn't made or endorsed by the MakeHuman project.
+
+## Rebuilding it
+
+You only need this if you change the design. The head is described in one file, `Human head.json`. The shared compiler in [asset-format](https://github.com/StoryUniverseStudio/asset-format) builds the Blender file from it:
+
+```
+python3 asset-format/asset_tool.py fetch human-head --build
+blender -b --factory-startup --python-exit-code 1 -P asset-format/compile.py -- "human-head/Human head.json" --make adjustable
+```
+
+Ready-made heads that can't be adjusted aren't stored here. Build one with `--make "Human head:Standard"`.
+
+Notes for AI agents are in [AGENTS.md](AGENTS.md). The version and other details are in [asset.json](asset.json), in a [format](https://github.com/StoryUniverseStudio/asset-format) that programs can read.
+
+## Textures
+
+None. Nothing here uses any image files.
+
+## Made with AI assistance
+
+This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https://www.anthropic.com/) (model ID `claude-opus-5-6`) in [Claude Code](https://claude.com/claude-code).
+
+- **What the AI did:** wrote the recipe and the parts, rendered the pictures and wrote this readme.
+- **What a person did:** directed the work, set the quality target and reviewed the results.
+
+## Licence
+
+[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). You can copy, change and use this for anything, including commercial work, without asking or giving credit. The full text is in [LICENSE](LICENSE).
+
+## Versions
+
+- **1.0.0:** first version

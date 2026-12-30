@@ -1,0 +1,565 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.5.1/asset.schema.json",
+  "schema": 1,
+  "name": "human-head",
+  "title": "Human head",
+  "description": "An adjustable adult head on a full body for Blender. Its age, proportions, expression and every part can be changed.",
+  "version": "1.0.0",
+  "type": "assembly",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/human-head",
+  "tags": ["adult", "bust", "character", "face", "head", "human", "person", "portrait"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "dependencies": {
+    "open": {
+      "StoryUniverseStudio/eye-materials": "1.0.0",
+      "StoryUniverseStudio/eyebrow": "1.0.0",
+      "StoryUniverseStudio/eyelash": "1.0.0",
+      "StoryUniverseStudio/face-detail": "1.0.0",
+      "StoryUniverseStudio/hair": "1.0.0",
+      "StoryUniverseStudio/human-body": "1.0.0",
+      "StoryUniverseStudio/human-eye": "1.0.0",
+      "StoryUniverseStudio/mouth-tissue": "1.0.0",
+      "StoryUniverseStudio/short-hair": "1.0.0",
+      "StoryUniverseStudio/skin": "1.0.0",
+      "StoryUniverseStudio/teeth": "1.0.0",
+      "StoryUniverseStudio/tongue": "1.0.0"
+    },
+    "build": {
+      "StoryUniverseStudio/asset-format": "1.5.1",
+      "StoryUniverseStudio/eye-materials": "1.0.0",
+      "StoryUniverseStudio/eyebrow": "1.0.0",
+      "StoryUniverseStudio/eyelash": "1.0.0",
+      "StoryUniverseStudio/face-detail": "1.0.0",
+      "StoryUniverseStudio/hair": "1.0.0",
+      "StoryUniverseStudio/human-body": "1.0.0",
+      "StoryUniverseStudio/human-eye": "1.0.0",
+      "StoryUniverseStudio/mouth-tissue": "1.0.0",
+      "StoryUniverseStudio/short-hair": "1.0.0",
+      "StoryUniverseStudio/skin": "1.0.0",
+      "StoryUniverseStudio/teeth": "1.0.0",
+      "StoryUniverseStudio/tongue": "1.0.0"
+    }
+  },
+  "recipes": ["Human head.json"],
+  "interface": {
+    "offers": [
+      {
+        "name": "Human head",
+        "kind": "collection",
+        "file": "Human head.blend",
+        "settings": [
+          {"name": "Detail", "type": "integer", "default": 2, "min": 1, "max": 3, "description": "1 Hero, 2 Standard, 3 Background"},
+          {
+            "name": "Bust only",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "description": "1 leaves out everything below the shoulders"
+          },
+          {
+            "name": "Sex",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Person. 0 is female, 1 is male, by average proportions"
+          },
+          {"name": "Age", "type": "number", "default": 30.0, "min": 25.0, "max": 90.0, "description": "Person. In years"},
+          {
+            "name": "Blink left",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Expression. On the person's own left"
+          },
+          {"name": "Blink right", "type": "number", "unit": "factor", "default": 0.0, "min": 0.0, "max": 1.0, "description": "Expression"},
+          {
+            "name": "Look left",
+            "type": "number",
+            "unit": "rad",
+            "default": 0.0,
+            "min": -0.7,
+            "max": 0.7,
+            "description": "Expression. Towards the person's own left"
+          },
+          {"name": "Look up", "type": "number", "unit": "rad", "default": 0.0, "min": -0.6, "max": 0.6, "description": "Expression"},
+          {"name": "Smile left", "type": "number", "unit": "factor", "default": 0.0, "min": 0.0, "max": 1.0, "description": "Expression"},
+          {"name": "Smile right", "type": "number", "unit": "factor", "default": 0.0, "min": 0.0, "max": 1.0, "description": "Expression"},
+          {"name": "Lips apart", "type": "number", "unit": "factor", "default": 0.0, "min": 0.0, "max": 1.0, "description": "Expression"},
+          {"name": "Jaw open", "type": "number", "unit": "factor", "default": 0.0, "min": 0.0, "max": 1.0, "description": "Expression"},
+          {"name": "Tone", "type": "number", "unit": "factor", "default": 0.22, "min": 0.0, "max": 1.0, "description": "Skin. Pale to dark"},
+          {"name": "Warmth", "type": "number", "unit": "factor", "default": 0.5, "min": 0.0, "max": 1.0, "description": "Skin"},
+          {"name": "Redness", "type": "number", "unit": "factor", "default": 0.5, "min": 0.0, "max": 1.0, "description": "Skin"},
+          {"name": "Shine", "type": "number", "unit": "factor", "default": 0.5, "min": 0.0, "max": 1.0, "description": "Skin"},
+          {"name": "Pores", "type": "number", "unit": "factor", "default": 1.0, "min": 0.0, "max": 2.0, "description": "Skin"},
+          {
+            "name": "Blemishes",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.5,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Skin. Freckles and spots"
+          },
+          {
+            "name": "Skin pattern",
+            "type": "integer",
+            "default": 1,
+            "min": 0,
+            "max": 1000,
+            "description": "Skin. Different lines for each person"
+          },
+          {
+            "name": "Wrinkles",
+            "type": "number",
+            "unit": "factor",
+            "default": 1.0,
+            "min": 0.0,
+            "max": 2.0,
+            "description": "Skin. How lined the face is for its age"
+          },
+          {"name": "Lip creases", "type": "number", "unit": "factor", "default": 1.0, "min": 0.0, "max": 2.0, "description": "Skin"},
+          {
+            "name": "Eye spacing",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": -0.0068,
+            "max": 0.0092,
+            "description": "Eyes. Added to the distance between the eyes"
+          },
+          {"name": "Eye diameter", "type": "number", "unit": "m", "default": 0.024, "min": 0.022, "max": 0.026, "description": "Eyes"},
+          {"name": "Pupil", "type": "number", "unit": "m", "default": 0.0035, "min": 0.0015, "max": 0.008, "description": "Eyes"},
+          {
+            "name": "Eye tone",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.55,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Eyes. Pale to dark"
+          },
+          {
+            "name": "Eye green",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Eyes. Brown or blue-grey to green"
+          },
+          {"name": "Veins", "type": "number", "unit": "factor", "default": 0.4, "min": 0.0, "max": 1.0, "description": "Eyes"},
+          {
+            "name": "Eye width",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Eyes. Length of the opening"
+          },
+          {
+            "name": "Eye opening",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Eyes. Height of the opening"
+          },
+          {"name": "Outer corner", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Eyes"},
+          {"name": "Inner corner", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Eyes"},
+          {"name": "Lid fold height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Eyes"},
+          {
+            "name": "Lid fold depth",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Eyes. Full and hooded to deep"
+          },
+          {"name": "Lid fold angle", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Eyes"},
+          {
+            "name": "Inner fold",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Eyes. How far the skin covers the inner corner"
+          },
+          {"name": "Eye bags", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Eyes"},
+          {
+            "name": "Hair tone",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.9,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Hair. Pale to black"
+          },
+          {"name": "Hair redness", "type": "number", "unit": "factor", "default": 0.05, "min": 0.0, "max": 1.0, "description": "Hair"},
+          {
+            "name": "Grey hair",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Hair. Share of the hairs that are grey"
+          },
+          {"name": "Brow hairs", "type": "integer", "default": 1700, "min": 0, "max": 4000, "description": "Brows and lashes. For the pair"},
+          {
+            "name": "Brow thickness",
+            "type": "number",
+            "unit": "factor",
+            "default": 1.0,
+            "min": 0.3,
+            "max": 2.0,
+            "description": "Brows and lashes"
+          },
+          {
+            "name": "Brow arch",
+            "type": "number",
+            "unit": "factor",
+            "default": 1.0,
+            "min": 0.0,
+            "max": 2.5,
+            "description": "Brows and lashes"
+          },
+          {"name": "Hair amount", "type": "number", "default": 1.0, "min": 0.0, "max": 1.5, "description": "Hair. 0 is bald"},
+          {"name": "Length on top", "type": "number", "unit": "m", "default": 0.045, "min": 0.003, "max": 0.09, "description": "Hair"},
+          {"name": "Length at the sides", "type": "number", "unit": "m", "default": 0.018, "min": 0.002, "max": 0.05, "description": "Hair"},
+          {"name": "Hair volume", "type": "number", "unit": "factor", "default": 1.0, "min": 0.0, "max": 2.0, "description": "Hair"},
+          {
+            "name": "Comb direction",
+            "type": "number",
+            "unit": "rad",
+            "default": 0.9,
+            "min": -3.14159,
+            "max": 3.14159,
+            "description": "Hair. 0 is forwards, positive is towards the person's own left"
+          },
+          {
+            "name": "Hairline",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": -0.012,
+            "max": 0.03,
+            "description": "Hair. Moves the front up"
+          },
+          {
+            "name": "Temples hair",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 0.04,
+            "description": "Hair. How far the hair has gone back at the temples"
+          },
+          {"name": "Hair clumping", "type": "number", "unit": "factor", "default": 0.65, "min": 0.0, "max": 1.0, "description": "Hair"},
+          {"name": "Messy hair", "type": "number", "unit": "factor", "default": 0.55, "min": 0.0, "max": 2.0, "description": "Hair"},
+          {
+            "name": "Lash length",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0088,
+            "min": 0.002,
+            "max": 0.016,
+            "description": "Brows and lashes. Of the longest upper lash"
+          },
+          {"name": "Whiteness", "type": "number", "unit": "factor", "default": 0.5, "min": 0.0, "max": 1.0, "description": "Teeth"},
+          {
+            "name": "Crooked teeth",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.5,
+            "min": 0.0,
+            "max": 3.0,
+            "description": "Teeth. Small shifts of each tooth"
+          },
+          {"name": "Head width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Head"},
+          {"name": "Head height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Head"},
+          {"name": "Head depth", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Head"},
+          {
+            "name": "Fullness",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Head. Lean to full"
+          },
+          {
+            "name": "Oval",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Head. Face shape, 0 to 1"
+          },
+          {
+            "name": "Round",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Head. Face shape, 0 to 1"
+          },
+          {
+            "name": "Square",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Head. Face shape, 0 to 1"
+          },
+          {
+            "name": "Rectangular",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Head. Face shape, 0 to 1"
+          },
+          {
+            "name": "Triangular",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Head. Face shape, 0 to 1"
+          },
+          {
+            "name": "Inverted triangular",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Head. Face shape, 0 to 1"
+          },
+          {
+            "name": "Diamond",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Head. Face shape, 0 to 1"
+          },
+          {
+            "name": "Forehead height",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Forehead and brows"
+          },
+          {
+            "name": "Forehead slope",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Forehead and brows"
+          },
+          {
+            "name": "Temples",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Forehead and brows. Hollow to full"
+          },
+          {
+            "name": "Brow height",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Forehead and brows"
+          },
+          {
+            "name": "Brow angle",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Forehead and brows"
+          },
+          {
+            "name": "Brow ridge",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Forehead and brows"
+          },
+          {"name": "Nose length", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Nose"},
+          {"name": "Nose width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Nose"},
+          {"name": "Nose depth", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Nose"},
+          {"name": "Bridge width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Nose"},
+          {"name": "Middle width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Nose"},
+          {"name": "Bridge height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Nose"},
+          {"name": "Nose hump", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Nose"},
+          {"name": "Nose curve", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Nose"},
+          {"name": "Tip width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Nose"},
+          {"name": "Tip height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Nose"},
+          {"name": "Nose base", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Nose"},
+          {"name": "Nostril width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Nose"},
+          {"name": "Nostril flare", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Nose"},
+          {"name": "Nostril angle", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Nose"},
+          {"name": "Cheekbones", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Cheeks"},
+          {"name": "Cheek fullness", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Cheeks"},
+          {"name": "Inner cheeks", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Cheeks"},
+          {"name": "Cheek height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Cheeks"},
+          {"name": "Laugh lines", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Cheeks"},
+          {"name": "Mouth width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Mouth"},
+          {
+            "name": "Mouth height",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Mouth. Where it sits on the face"
+          },
+          {"name": "Mouth forward", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Mouth"},
+          {"name": "Mouth corners", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Mouth"},
+          {
+            "name": "Upper lip fullness",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Mouth"
+          },
+          {
+            "name": "Lower lip fullness",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Mouth"
+          },
+          {"name": "Upper lip height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Mouth"},
+          {"name": "Lower lip height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Mouth"},
+          {"name": "Cupid's bow", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Mouth"},
+          {"name": "Philtrum", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Mouth"},
+          {
+            "name": "Chin height",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Chin and jaw"
+          },
+          {"name": "Chin width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Chin and jaw"},
+          {
+            "name": "Chin forward",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Chin and jaw"
+          },
+          {"name": "Chin cleft", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Chin and jaw"},
+          {"name": "Jaw width", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Chin and jaw"},
+          {"name": "Jaw length", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Chin and jaw"},
+          {"name": "Underbite", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Chin and jaw"},
+          {"name": "Ear size", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Ears and neck"},
+          {"name": "Ears out", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Ears and neck"},
+          {"name": "Ear lobes", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Ears and neck"},
+          {
+            "name": "Neck width",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Ears and neck"
+          },
+          {
+            "name": "Neck depth",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Ears and neck"
+          },
+          {
+            "name": "Uneven brows",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Unevenness. No real face is the same on both sides"
+          },
+          {
+            "name": "Uneven cheeks",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Unevenness. No real face is the same on both sides"
+          },
+          {
+            "name": "Uneven jaw",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Unevenness. No real face is the same on both sides"
+          },
+          {
+            "name": "Uneven mouth",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Unevenness. No real face is the same on both sides"
+          },
+          {
+            "name": "Uneven nose",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Unevenness. No real face is the same on both sides"
+          },
+          {"name": "Shown", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "0 hides all of it"}
+        ]
+      }
+    ]
+  }
+}

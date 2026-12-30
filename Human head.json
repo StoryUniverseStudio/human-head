@@ -1,0 +1,1581 @@
+{
+  "recipe": 1,
+  "name": "Human head",
+  "size": 0.1,
+  "controls": [
+    {
+      "name": "Detail",
+      "as": "detail",
+      "default": 2,
+      "min": 1,
+      "max": 3,
+      "about": "1 Hero, 2 Standard, 3 Background"
+    },
+    {
+      "name": "Bust only",
+      "as": "bust_only",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "about": "1 leaves out everything below the shoulders"
+    },
+    {
+      "name": "Sex",
+      "as": "sex",
+      "group": "Person",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "0 is female, 1 is male, by average proportions"
+    },
+    {
+      "name": "Age",
+      "as": "age",
+      "group": "Person",
+      "default": 30.0,
+      "min": 25,
+      "max": 90,
+      "about": "In years"
+    },
+    {
+      "name": "Blink left",
+      "as": "blink_left",
+      "group": "Expression",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "On the person's own left"
+    },
+    {
+      "name": "Blink right",
+      "as": "blink_right",
+      "group": "Expression",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Look left",
+      "as": "look_left",
+      "group": "Expression",
+      "default": 0.0,
+      "min": -0.7,
+      "max": 0.7,
+      "unit": "rad",
+      "about": "Towards the person's own left"
+    },
+    {
+      "name": "Look up",
+      "as": "look_up",
+      "group": "Expression",
+      "default": 0.0,
+      "min": -0.6,
+      "max": 0.6,
+      "unit": "rad"
+    },
+    {
+      "name": "Smile left",
+      "as": "smile_left",
+      "group": "Expression",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Smile right",
+      "as": "smile_right",
+      "group": "Expression",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Lips apart",
+      "as": "lips_apart",
+      "group": "Expression",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Jaw open",
+      "as": "jaw_open",
+      "group": "Expression",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Tone",
+      "as": "tone",
+      "group": "Skin",
+      "default": 0.22,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Pale to dark"
+    },
+    {
+      "name": "Warmth",
+      "as": "warmth",
+      "group": "Skin",
+      "default": 0.5,
+      "min": 0,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Redness",
+      "as": "redness",
+      "group": "Skin",
+      "default": 0.5,
+      "min": 0,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Shine",
+      "as": "shine",
+      "group": "Skin",
+      "default": 0.5,
+      "min": 0,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Pores",
+      "as": "pores",
+      "group": "Skin",
+      "default": 1.0,
+      "min": 0,
+      "max": 2,
+      "unit": "share"
+    },
+    {
+      "name": "Blemishes",
+      "as": "blemishes",
+      "group": "Skin",
+      "default": 0.5,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Freckles and spots"
+    },
+    {
+      "name": "Skin pattern",
+      "as": "skin_pattern",
+      "group": "Skin",
+      "default": 1,
+      "min": 0,
+      "max": 1000,
+      "about": "Different lines for each person"
+    },
+    {
+      "name": "Wrinkles",
+      "as": "wrinkles",
+      "group": "Skin",
+      "default": 1.0,
+      "min": 0,
+      "max": 2,
+      "unit": "share",
+      "about": "How lined the face is for its age"
+    },
+    {
+      "name": "Lip creases",
+      "as": "lip_creases",
+      "group": "Skin",
+      "default": 1.0,
+      "min": 0,
+      "max": 2,
+      "unit": "share"
+    },
+    {
+      "name": "Eye spacing",
+      "as": "eye_spacing",
+      "group": "Eyes",
+      "default": 0.0,
+      "min": -0.0068,
+      "max": 0.0092,
+      "unit": "m",
+      "about": "Added to the distance between the eyes"
+    },
+    {
+      "name": "Eye diameter",
+      "as": "eye_diameter",
+      "group": "Eyes",
+      "default": 0.024,
+      "min": 0.022,
+      "max": 0.026,
+      "unit": "m"
+    },
+    {
+      "name": "Pupil",
+      "as": "pupil",
+      "group": "Eyes",
+      "default": 0.0035,
+      "min": 0.0015,
+      "max": 0.008,
+      "unit": "m"
+    },
+    {
+      "name": "Eye tone",
+      "as": "eye_tone",
+      "group": "Eyes",
+      "default": 0.55,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Pale to dark"
+    },
+    {
+      "name": "Eye green",
+      "as": "eye_green",
+      "group": "Eyes",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Brown or blue-grey to green"
+    },
+    {
+      "name": "Veins",
+      "as": "veins",
+      "group": "Eyes",
+      "default": 0.4,
+      "min": 0,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Eye width",
+      "as": "eye_width",
+      "group": "Eyes",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Length of the opening"
+    },
+    {
+      "name": "Eye opening",
+      "as": "eye_opening",
+      "group": "Eyes",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Height of the opening"
+    },
+    {
+      "name": "Outer corner",
+      "as": "outer_corner",
+      "group": "Eyes",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Inner corner",
+      "as": "inner_corner",
+      "group": "Eyes",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Lid fold height",
+      "as": "lid_fold_height",
+      "group": "Eyes",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Lid fold depth",
+      "as": "lid_fold_depth",
+      "group": "Eyes",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Full and hooded to deep"
+    },
+    {
+      "name": "Lid fold angle",
+      "as": "lid_fold_angle",
+      "group": "Eyes",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Inner fold",
+      "as": "inner_fold",
+      "group": "Eyes",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "How far the skin covers the inner corner"
+    },
+    {
+      "name": "Eye bags",
+      "as": "eye_bags",
+      "group": "Eyes",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Hair tone",
+      "as": "hair_tone",
+      "group": "Hair",
+      "default": 0.9,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Pale to black"
+    },
+    {
+      "name": "Hair redness",
+      "as": "hair_redness",
+      "group": "Hair",
+      "default": 0.05,
+      "min": 0,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Grey hair",
+      "as": "grey_hair",
+      "group": "Hair",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Share of the hairs that are grey"
+    },
+    {
+      "name": "Brow hairs",
+      "as": "brow_hairs",
+      "group": "Brows and lashes",
+      "default": 1700,
+      "min": 0,
+      "max": 4000,
+      "about": "For the pair"
+    },
+    {
+      "name": "Brow thickness",
+      "as": "brow_thickness",
+      "group": "Brows and lashes",
+      "default": 1.0,
+      "min": 0.3,
+      "max": 2,
+      "unit": "share"
+    },
+    {
+      "name": "Brow arch",
+      "as": "brow_arch",
+      "group": "Brows and lashes",
+      "default": 1.0,
+      "min": 0,
+      "max": 2.5,
+      "unit": "share"
+    },
+    {
+      "name": "Hair amount",
+      "as": "hair_amount",
+      "default": 1.0,
+      "min": 0,
+      "max": 1.5,
+      "about": "0 is bald",
+      "group": "Hair"
+    },
+    {
+      "name": "Length on top",
+      "as": "length_on_top",
+      "default": 0.045,
+      "min": 0.003,
+      "max": 0.09,
+      "unit": "m",
+      "group": "Hair"
+    },
+    {
+      "name": "Length at the sides",
+      "as": "length_at_the_sides",
+      "default": 0.018,
+      "min": 0.002,
+      "max": 0.05,
+      "unit": "m",
+      "group": "Hair"
+    },
+    {
+      "name": "Hair volume",
+      "as": "hair_volume",
+      "default": 1.0,
+      "min": 0,
+      "max": 2,
+      "unit": "share",
+      "group": "Hair"
+    },
+    {
+      "name": "Comb direction",
+      "as": "comb_direction",
+      "default": 0.9,
+      "min": -3.14159,
+      "max": 3.14159,
+      "unit": "rad",
+      "about": "0 is forwards, positive is towards the person's own left",
+      "group": "Hair"
+    },
+    {
+      "name": "Hairline",
+      "as": "hairline",
+      "default": 0.0,
+      "min": -0.012,
+      "max": 0.03,
+      "unit": "m",
+      "about": "Moves the front up",
+      "group": "Hair"
+    },
+    {
+      "name": "Temples hair",
+      "as": "temples_hair",
+      "default": 0.0,
+      "min": 0,
+      "max": 0.04,
+      "unit": "m",
+      "about": "How far the hair has gone back at the temples",
+      "group": "Hair"
+    },
+    {
+      "name": "Hair clumping",
+      "as": "hair_clumping",
+      "default": 0.65,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "group": "Hair"
+    },
+    {
+      "name": "Messy hair",
+      "as": "messy_hair",
+      "default": 0.55,
+      "min": 0,
+      "max": 2,
+      "unit": "share",
+      "group": "Hair"
+    },
+    {
+      "name": "Lash length",
+      "as": "lash_length",
+      "group": "Brows and lashes",
+      "default": 0.0088,
+      "min": 0.002,
+      "max": 0.016,
+      "unit": "m",
+      "about": "Of the longest upper lash"
+    },
+    {
+      "name": "Whiteness",
+      "as": "whiteness",
+      "group": "Teeth",
+      "default": 0.5,
+      "min": 0,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Crooked teeth",
+      "as": "crooked_teeth",
+      "group": "Teeth",
+      "default": 0.5,
+      "min": 0,
+      "max": 3,
+      "unit": "share",
+      "about": "Small shifts of each tooth"
+    },
+    {
+      "name": "Head width",
+      "as": "head_width",
+      "group": "Head",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Head height",
+      "as": "head_height",
+      "group": "Head",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Head depth",
+      "as": "head_depth",
+      "group": "Head",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Fullness",
+      "as": "fullness",
+      "group": "Head",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Lean to full"
+    },
+    {
+      "name": "Oval",
+      "as": "oval",
+      "group": "Head",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Face shape, 0 to 1"
+    },
+    {
+      "name": "Round",
+      "as": "round",
+      "group": "Head",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Face shape, 0 to 1"
+    },
+    {
+      "name": "Square",
+      "as": "square",
+      "group": "Head",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Face shape, 0 to 1"
+    },
+    {
+      "name": "Rectangular",
+      "as": "rectangular",
+      "group": "Head",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Face shape, 0 to 1"
+    },
+    {
+      "name": "Triangular",
+      "as": "triangular",
+      "group": "Head",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Face shape, 0 to 1"
+    },
+    {
+      "name": "Inverted triangular",
+      "as": "inverted_triangular",
+      "group": "Head",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Face shape, 0 to 1"
+    },
+    {
+      "name": "Diamond",
+      "as": "diamond",
+      "group": "Head",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Face shape, 0 to 1"
+    },
+    {
+      "name": "Forehead height",
+      "as": "forehead_height",
+      "group": "Forehead and brows",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Forehead slope",
+      "as": "forehead_slope",
+      "group": "Forehead and brows",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Temples",
+      "as": "temples",
+      "group": "Forehead and brows",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Hollow to full"
+    },
+    {
+      "name": "Brow height",
+      "as": "brow_height",
+      "group": "Forehead and brows",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Brow angle",
+      "as": "brow_angle",
+      "group": "Forehead and brows",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Brow ridge",
+      "as": "brow_ridge",
+      "group": "Forehead and brows",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Nose length",
+      "as": "nose_length",
+      "group": "Nose",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Nose width",
+      "as": "nose_width",
+      "group": "Nose",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Nose depth",
+      "as": "nose_depth",
+      "group": "Nose",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Bridge width",
+      "as": "bridge_width",
+      "group": "Nose",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Middle width",
+      "as": "middle_width",
+      "group": "Nose",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Bridge height",
+      "as": "bridge_height",
+      "group": "Nose",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Nose hump",
+      "as": "nose_hump",
+      "group": "Nose",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Nose curve",
+      "as": "nose_curve",
+      "group": "Nose",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Tip width",
+      "as": "tip_width",
+      "group": "Nose",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Tip height",
+      "as": "tip_height",
+      "group": "Nose",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Nose base",
+      "as": "nose_base",
+      "group": "Nose",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Nostril width",
+      "as": "nostril_width",
+      "group": "Nose",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Nostril flare",
+      "as": "nostril_flare",
+      "group": "Nose",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Nostril angle",
+      "as": "nostril_angle",
+      "group": "Nose",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Cheekbones",
+      "as": "cheekbones",
+      "group": "Cheeks",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Cheek fullness",
+      "as": "cheek_fullness",
+      "group": "Cheeks",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Inner cheeks",
+      "as": "inner_cheeks",
+      "group": "Cheeks",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Cheek height",
+      "as": "cheek_height",
+      "group": "Cheeks",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Laugh lines",
+      "as": "laugh_lines",
+      "group": "Cheeks",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Mouth width",
+      "as": "mouth_width",
+      "group": "Mouth",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Mouth height",
+      "as": "mouth_height",
+      "group": "Mouth",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "Where it sits on the face"
+    },
+    {
+      "name": "Mouth forward",
+      "as": "mouth_forward",
+      "group": "Mouth",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Mouth corners",
+      "as": "mouth_corners",
+      "group": "Mouth",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Upper lip fullness",
+      "as": "upper_lip_fullness",
+      "group": "Mouth",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Lower lip fullness",
+      "as": "lower_lip_fullness",
+      "group": "Mouth",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Upper lip height",
+      "as": "upper_lip_height",
+      "group": "Mouth",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Lower lip height",
+      "as": "lower_lip_height",
+      "group": "Mouth",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Cupid's bow",
+      "as": "cupid_s_bow",
+      "group": "Mouth",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Philtrum",
+      "as": "philtrum",
+      "group": "Mouth",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Chin height",
+      "as": "chin_height",
+      "group": "Chin and jaw",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Chin width",
+      "as": "chin_width",
+      "group": "Chin and jaw",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Chin forward",
+      "as": "chin_forward",
+      "group": "Chin and jaw",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Chin cleft",
+      "as": "chin_cleft",
+      "group": "Chin and jaw",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Jaw width",
+      "as": "jaw_width",
+      "group": "Chin and jaw",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Jaw length",
+      "as": "jaw_length",
+      "group": "Chin and jaw",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Underbite",
+      "as": "underbite",
+      "group": "Chin and jaw",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Ear size",
+      "as": "ear_size",
+      "group": "Ears and neck",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Ears out",
+      "as": "ears_out",
+      "group": "Ears and neck",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Ear lobes",
+      "as": "ear_lobes",
+      "group": "Ears and neck",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Neck width",
+      "as": "neck_width",
+      "group": "Ears and neck",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Neck depth",
+      "as": "neck_depth",
+      "group": "Ears and neck",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Uneven brows",
+      "as": "uneven_brows",
+      "group": "Unevenness",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "No real face is the same on both sides"
+    },
+    {
+      "name": "Uneven cheeks",
+      "as": "uneven_cheeks",
+      "group": "Unevenness",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "No real face is the same on both sides"
+    },
+    {
+      "name": "Uneven jaw",
+      "as": "uneven_jaw",
+      "group": "Unevenness",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "No real face is the same on both sides"
+    },
+    {
+      "name": "Uneven mouth",
+      "as": "uneven_mouth",
+      "group": "Unevenness",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "No real face is the same on both sides"
+    },
+    {
+      "name": "Uneven nose",
+      "as": "uneven_nose",
+      "group": "Unevenness",
+      "default": 0.0,
+      "min": -1,
+      "max": 1,
+      "unit": "share",
+      "about": "No real face is the same on both sides"
+    }
+  ],
+  "read": {
+    "eye_female_young_x": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, female young",
+      "index": 0
+    },
+    "eye_female_young_y": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, female young",
+      "index": 1
+    },
+    "eye_female_young_z": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, female young",
+      "index": 2
+    },
+    "eye_female_old_x": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, female old",
+      "index": 0
+    },
+    "eye_female_old_y": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, female old",
+      "index": 1
+    },
+    "eye_female_old_z": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, female old",
+      "index": 2
+    },
+    "eye_male_young_x": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, male young",
+      "index": 0
+    },
+    "eye_male_young_y": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, male young",
+      "index": 1
+    },
+    "eye_male_young_z": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, male young",
+      "index": 2
+    },
+    "eye_male_old_x": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, male old",
+      "index": 0
+    },
+    "eye_male_old_y": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, male old",
+      "index": 1
+    },
+    "eye_male_old_z": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, male old",
+      "index": 2
+    },
+    "head_width_less_x": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Head width -",
+      "index": 0
+    },
+    "head_width_less_y": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Head width -",
+      "index": 1
+    },
+    "head_width_less_z": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Head width -",
+      "index": 2
+    },
+    "head_width_more_x": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Head width +",
+      "index": 0
+    },
+    "head_width_more_y": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Head width +",
+      "index": 1
+    },
+    "head_width_more_z": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Head width +",
+      "index": 2
+    },
+    "head_height_less_z": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Head height -",
+      "index": 2
+    },
+    "head_height_more_z": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Head height +",
+      "index": 2
+    },
+    "head_depth_less_y": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Head depth -",
+      "index": 1
+    },
+    "head_depth_more_y": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Head depth +",
+      "index": 1
+    },
+    "eye_bags_less_x": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Eye bags -",
+      "index": 0
+    },
+    "eye_bags_less_y": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Eye bags -",
+      "index": 1
+    },
+    "eye_bags_less_z": {
+      "from": "human-body/Human body",
+      "object": "Human body",
+      "property": "Eye, Eye bags -",
+      "index": 2
+    }
+  },
+  "worked_out": {
+    "old": "=(age-25)/65",
+    "eye_base_x": "=(1-sex)*((1-old)*eye_female_young_x+old*eye_female_old_x)+sex*((1-old)*eye_male_young_x+old*eye_male_old_x)",
+    "eye_x": "=eye_base_x+max(head_width,0)*head_width_more_x+max(-head_width,0)*head_width_less_x+max(-eye_bags,0)*eye_bags_less_x+eye_spacing/2",
+    "eye_base_y": "=(1-sex)*((1-old)*eye_female_young_y+old*eye_female_old_y)+sex*((1-old)*eye_male_young_y+old*eye_male_old_y)",
+    "eye_y": "=eye_base_y+max(head_width,0)*head_width_more_y+max(-head_width,0)*head_width_less_y+max(head_depth,0)*head_depth_more_y+max(-head_depth,0)*head_depth_less_y+max(-eye_bags,0)*eye_bags_less_y",
+    "eye_base_z": "=(1-sex)*((1-old)*eye_female_young_z+old*eye_female_old_z)+sex*((1-old)*eye_male_young_z+old*eye_male_old_z)",
+    "eye_z": "=eye_base_z+max(head_width,0)*head_width_more_z+max(-head_width,0)*head_width_less_z+max(head_height,0)*head_height_more_z+max(-head_height,0)*head_height_less_z+max(-eye_bags,0)*eye_bags_less_z"
+  },
+  "parts": {
+    "Human body": "human-body/Human body",
+    "Face detail": "face-detail/Face detail",
+    "Human eye": "human-eye/Human eye",
+    "Tear line": "human-eye/Tear line",
+    "Eyebrow": "eyebrow/Eyebrow",
+    "Eyelash": "eyelash/Eyelash",
+    "Teeth": "teeth/Teeth",
+    "Tongue": "tongue/Tongue",
+    "Short hair": "short-hair/Short hair"
+  },
+  "materials": {
+    "Skin": "skin/Skin",
+    "Eye white": "eye-materials/Eye materials",
+    "Cornea": "eye-materials/Eye materials",
+    "Iris": "eye-materials/Eye materials",
+    "Pupil": "eye-materials/Eye materials",
+    "Tear film": "eye-materials/Eye materials",
+    "Hair": "hair/Hair",
+    "Enamel": "mouth-tissue/Mouth tissue",
+    "Gum": "mouth-tissue/Mouth tissue",
+    "Tongue": "mouth-tissue/Mouth tissue"
+  },
+  "pieces": [
+    {
+      "name": "body",
+      "part": "Human body",
+      "mesh": {
+        "from": "human-body/Human body",
+        "object": "Human body"
+      },
+      "settings": {
+        "Detail": "=detail+1",
+        "Bust only": "=bust_only",
+        "Sex": "=sex",
+        "Age": "=age",
+        "Blink left": "=min(1,blink_left+max(0,-look_up)*0.75*(1-blink_left))",
+        "Blink right": "=min(1,blink_right+max(0,-look_up)*0.75*(1-blink_right))",
+        "Look left": "=look_left",
+        "Look up": "=look_up",
+        "Smile left": "=smile_left",
+        "Smile right": "=smile_right",
+        "Lips apart": "=lips_apart",
+        "Jaw open": "=jaw_open",
+        "Eye spacing": "=eye_spacing",
+        "Eye diameter": "=eye_diameter",
+        "Head width": "=head_width",
+        "Head height": "=head_height",
+        "Head depth": "=head_depth",
+        "Fullness": "=fullness",
+        "Oval": "=oval",
+        "Round": "=round",
+        "Square": "=square",
+        "Rectangular": "=rectangular",
+        "Triangular": "=triangular",
+        "Inverted triangular": "=inverted_triangular",
+        "Diamond": "=diamond",
+        "Forehead height": "=forehead_height",
+        "Forehead slope": "=forehead_slope",
+        "Temples": "=temples",
+        "Brow height": "=brow_height",
+        "Brow angle": "=brow_angle",
+        "Brow ridge": "=brow_ridge",
+        "Eye width": "=eye_width",
+        "Eye opening": "=eye_opening",
+        "Outer corner": "=outer_corner",
+        "Inner corner": "=inner_corner",
+        "Lid fold height": "=lid_fold_height",
+        "Lid fold depth": "=lid_fold_depth",
+        "Lid fold angle": "=lid_fold_angle",
+        "Inner fold": "=inner_fold",
+        "Eye bags": "=eye_bags",
+        "Nose length": "=nose_length",
+        "Nose width": "=nose_width",
+        "Nose depth": "=nose_depth",
+        "Bridge width": "=bridge_width",
+        "Middle width": "=middle_width",
+        "Bridge height": "=bridge_height",
+        "Nose hump": "=nose_hump",
+        "Nose curve": "=nose_curve",
+        "Tip width": "=tip_width",
+        "Tip height": "=tip_height",
+        "Nose base": "=nose_base",
+        "Nostril width": "=nostril_width",
+        "Nostril flare": "=nostril_flare",
+        "Nostril angle": "=nostril_angle",
+        "Cheekbones": "=cheekbones",
+        "Cheek fullness": "=cheek_fullness",
+        "Inner cheeks": "=inner_cheeks",
+        "Cheek height": "=cheek_height",
+        "Laugh lines": "=laugh_lines",
+        "Mouth width": "=mouth_width",
+        "Mouth height": "=mouth_height",
+        "Mouth forward": "=mouth_forward",
+        "Mouth corners": "=mouth_corners",
+        "Upper lip fullness": "=upper_lip_fullness",
+        "Lower lip fullness": "=lower_lip_fullness",
+        "Upper lip height": "=upper_lip_height",
+        "Lower lip height": "=lower_lip_height",
+        "Cupid's bow": "=cupid_s_bow",
+        "Philtrum": "=philtrum",
+        "Chin height": "=chin_height",
+        "Chin width": "=chin_width",
+        "Chin forward": "=chin_forward",
+        "Chin cleft": "=chin_cleft",
+        "Jaw width": "=jaw_width",
+        "Jaw length": "=jaw_length",
+        "Underbite": "=underbite",
+        "Ear size": "=ear_size",
+        "Ears out": "=ears_out",
+        "Ear lobes": "=ear_lobes",
+        "Neck width": "=neck_width",
+        "Neck depth": "=neck_depth",
+        "Uneven brows": "=uneven_brows",
+        "Uneven cheeks": "=uneven_cheeks",
+        "Uneven jaw": "=uneven_jaw",
+        "Uneven mouth": "=uneven_mouth",
+        "Uneven nose": "=uneven_nose"
+      },
+      "materials": {
+        "Skin": "Skin"
+      },
+      "then": [
+        {
+          "part": "Face detail",
+          "settings": {
+            "Detail": "=detail+1",
+            "Age": "=age",
+            "Wrinkles": "=wrinkles",
+            "Lip creases": "=lip_creases",
+            "Smile left": "=smile_left",
+            "Smile right": "=smile_right",
+            "Seed": "=skin_pattern"
+          }
+        }
+      ],
+      "properties": {
+        "Tone": "=tone",
+        "Warmth": "=warmth",
+        "Redness": "=redness",
+        "Shine": "=shine",
+        "Pores": "=pores",
+        "Blemishes": "=blemishes"
+      },
+      "open": true
+    },
+    {
+      "repeat": {
+        "each": [
+          "side",
+          "s"
+        ],
+        "rows": [
+          [
+            "left",
+            1
+          ],
+          [
+            "right",
+            -1
+          ]
+        ]
+      },
+      "name": "{side} eye",
+      "part": "Human eye",
+      "at": [
+        "={s}*eye_x",
+        "=eye_y",
+        "=eye_z"
+      ],
+      "turn": [
+        "=-look_up",
+        0,
+        "=look_left"
+      ],
+      "settings": {
+        "Detail": "=detail+1",
+        "Diameter": "=eye_diameter",
+        "Pupil": "=pupil"
+      },
+      "materials": {
+        "Sclera": "Eye white",
+        "Cornea": "Cornea",
+        "Iris": "Iris",
+        "Pupil material": "Pupil"
+      },
+      "properties": {
+        "Eye tone": "=eye_tone",
+        "Eye green": "=eye_green",
+        "Veins": "=veins"
+      },
+      "open": true
+    },
+    {
+      "name": "tear lines",
+      "part": "Tear line",
+      "settings": {
+        "Body": {
+          "piece": "body"
+        },
+        "Detail": "=detail+1"
+      },
+      "materials": {
+        "Water": "Tear film"
+      },
+      "open": true
+    },
+    {
+      "name": "eyebrows",
+      "start": "hair",
+      "part": "Eyebrow",
+      "settings": {
+        "Body": {
+          "piece": "body"
+        },
+        "Detail": "=detail+1",
+        "Hairs": "=brow_hairs",
+        "Thickness": "=brow_thickness",
+        "Arch": "=brow_arch"
+      },
+      "materials": {
+        "Hair": "Hair"
+      },
+      "properties": {
+        "Hair tone": "=hair_tone",
+        "Hair redness": "=hair_redness",
+        "Grey hair": "=grey_hair"
+      }
+    },
+    {
+      "name": "eyelashes",
+      "start": "hair",
+      "part": "Eyelash",
+      "settings": {
+        "Body": {
+          "piece": "body"
+        },
+        "Detail": "=detail+1",
+        "Length": "=lash_length"
+      },
+      "materials": {
+        "Hair": "Hair"
+      },
+      "properties": {
+        "Hair tone": "=hair_tone",
+        "Hair redness": "=hair_redness",
+        "Grey hair": "=grey_hair"
+      }
+    },
+    {
+      "name": "teeth",
+      "part": "Teeth",
+      "mesh": {
+        "from": "teeth/Teeth",
+        "object": "Teeth"
+      },
+      "settings": {
+        "Body": {
+          "piece": "body"
+        },
+        "Detail": "=detail+1",
+        "Crooked": "=crooked_teeth"
+      },
+      "materials": {
+        "Enamel": "Enamel",
+        "Gum": "Gum"
+      },
+      "properties": {
+        "Whiteness": "=whiteness"
+      },
+      "open": true
+    },
+    {
+      "name": "tongue",
+      "part": "Tongue",
+      "mesh": {
+        "from": "tongue/Tongue",
+        "object": "Tongue"
+      },
+      "settings": {
+        "Body": {
+          "piece": "body"
+        },
+        "Detail": "=detail+1"
+      },
+      "materials": {
+        "Tongue": "Tongue"
+      },
+      "open": true
+    },
+    {
+      "name": "hair",
+      "start": "hair",
+      "part": "Short hair",
+      "settings": {
+        "Body": {
+          "piece": "body"
+        },
+        "Detail": "=detail+1",
+        "Hairs": "=180*hair_amount",
+        "Length on top": "=length_on_top",
+        "Length at the sides": "=length_at_the_sides",
+        "Volume": "=hair_volume",
+        "Comb direction": "=comb_direction",
+        "Hairline": "=hairline",
+        "Temples": "=temples_hair",
+        "Clumping": "=hair_clumping",
+        "Messy": "=messy_hair"
+      },
+      "materials": {
+        "Hair": "Hair"
+      },
+      "properties": {
+        "Hair tone": "=hair_tone",
+        "Hair redness": "=hair_redness",
+        "Grey hair": "=grey_hair"
+      }
+    }
+  ],
+  "ready_made": [
+    {
+      "name": "Human head",
+      "settings": {
+        "Bust only": 1
+      }
+    }
+  ]
+}
