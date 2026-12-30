@@ -4,7 +4,7 @@ An adjustable adult head on a full body for Blender. Its age, proportions, expre
 
 ![Three invented people with different faces, skin and hair](images/preview.jpg)
 
-- **121 settings:** age, face shape, skin, eyes, hair and expressions
+- **128 settings:** age, face shape, skin, eyes, hair, expressions and speech
 - **Everything is a separate part** that can be changed or replaced: body, eyes, brows, lashes, teeth, tongue and hair
 - **Three detail levels:** for 4K close-ups, normal shots and backgrounds
 - **CC0:** free for anything, with no credit needed
@@ -43,6 +43,31 @@ Detail is 1 for Hero, 2 for Standard and 3 for Background. Start with Standard, 
 
 ![Close-up of the hair, brows and eyes](images/close-up.jpg)
 
+## Speech
+
+![The mouth saying m, f, th, l, sh, oo, ee and ah](images/speech.jpg)
+
+From the top left: m, f, th, l, sh, oo, ee, ah. These values are good starting points. Everything not listed is 0. Real speech runs together, so use less of each shape in fast speech and start each one a little before its sound.
+
+| Sound | Settings |
+|---|---|
+| m, b, p | Press lips 1 |
+| f, v | Lower lip in 1 |
+| th | Jaw open 0.15, Lips apart 0.3, Tongue out 1 |
+| t, d, n | Jaw open 0.08, Lips apart 0.4, Tongue up 1 |
+| l | Jaw open 0.2, Lips apart 0.3, Tongue up 1 |
+| s, z | Lips apart 0.5, Wide lips 0.4 |
+| sh, ch, j | Funnel 0.9 |
+| k, g, ng, h | Jaw open 0.15, Lips apart 0.3 |
+| r | Pucker 0.35, Funnel 0.35, Jaw open 0.08 |
+| oo, w | Pucker 1 |
+| oh | Pucker 0.55, Jaw open 0.3 |
+| ah | Jaw open 0.5, Lips apart 0.2 |
+| eh | Jaw open 0.25, Wide lips 0.4, Lips apart 0.3 |
+| ee, y | Wide lips 0.9, Lips apart 0.5, Jaw open 0.05 |
+
+They mix with smiles, frowns and raised brows.
+
 ## Settings
 
 | Group | Settings |
@@ -50,6 +75,7 @@ Detail is 1 for Hero, 2 for Standard and 3 for Background. Start with Standard, 
 | General | Detail, Bust only |
 | Person | Sex, Age |
 | Expression | Blink left, Blink right, Look left, Look up, Smile left, Smile right, Lips apart, Jaw open, Brow up left, Brow up right, Frown, Worry |
+| Speech | Pucker, Funnel, Wide lips, Press lips, Lower lip in, Tongue up, Tongue out |
 | Skin | Tone, Warmth, Redness, Shine, Pores, Blemishes, Skin pattern, Wrinkles, Lip creases |
 | Eyes | Eye spacing, Eye diameter, Pupil, Eye tone, Eye green, Veins, Eye width, Eye opening, Outer corner, Inner corner, Lid fold height, Lid fold depth, Lid fold angle, Inner fold, Eye bags |
 | Hair | Hair tone, Hair redness, Grey hair, Hair amount, Length on top, Length at the sides, Hair volume, Comb direction, Hairline, Temples hair, Hair clumping, Messy hair |
@@ -84,7 +110,7 @@ Most face settings run from -1 to 1, and 0 is average. Left and right are the pe
 ## Limits
 
 - It covers average ancestry and average build only.
-- The mouth can smile and open, but it can't make the shapes of speech yet.
+- It doesn't lip-sync by itself. You set or animate the sounds.
 - There is one hairstyle, straight and short.
 - It has a full body, but only the head has fine detail. There is no rig and there are no clothes.
 
@@ -124,5 +150,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.2.0:** the mouth can speak. Adds Pucker, Funnel, Wide lips, Press lips, Lower lip in, Tongue up and Tongue out. Uses Human body 1.2.0 and Tongue 1.1.0
 - **1.1.0:** brows that move: Brow up left, Brow up right, Frown and Worry. The smile is wider and more natural, so the same Smile value looks different. Uses Human body 1.1.0 and Face detail 1.1.0
 - **1.0.0:** first version

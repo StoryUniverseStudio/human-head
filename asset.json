@@ -4,7 +4,7 @@
   "name": "human-head",
   "title": "Human head",
   "description": "An adjustable adult head on a full body for Blender. Its age, proportions, expression and every part can be changed.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/human-head",
@@ -18,13 +18,13 @@
       "StoryUniverseStudio/eyelash": "1.0.0",
       "StoryUniverseStudio/face-detail": "1.1.0",
       "StoryUniverseStudio/hair": "1.0.0",
-      "StoryUniverseStudio/human-body": "1.1.0",
+      "StoryUniverseStudio/human-body": "1.2.0",
       "StoryUniverseStudio/human-eye": "1.0.0",
       "StoryUniverseStudio/mouth-tissue": "1.0.0",
       "StoryUniverseStudio/short-hair": "1.0.0",
       "StoryUniverseStudio/skin": "1.0.0",
       "StoryUniverseStudio/teeth": "1.0.0",
-      "StoryUniverseStudio/tongue": "1.0.0"
+      "StoryUniverseStudio/tongue": "1.1.0"
     },
     "build": {
       "StoryUniverseStudio/asset-format": "1.5.1",
@@ -33,13 +33,13 @@
       "StoryUniverseStudio/eyelash": "1.0.0",
       "StoryUniverseStudio/face-detail": "1.1.0",
       "StoryUniverseStudio/hair": "1.0.0",
-      "StoryUniverseStudio/human-body": "1.1.0",
+      "StoryUniverseStudio/human-body": "1.2.0",
       "StoryUniverseStudio/human-eye": "1.0.0",
       "StoryUniverseStudio/mouth-tissue": "1.0.0",
       "StoryUniverseStudio/short-hair": "1.0.0",
       "StoryUniverseStudio/skin": "1.0.0",
       "StoryUniverseStudio/teeth": "1.0.0",
-      "StoryUniverseStudio/tongue": "1.0.0"
+      "StoryUniverseStudio/tongue": "1.1.0"
     }
   },
   "recipes": ["Human head.json"],
@@ -120,6 +120,69 @@
             "min": 0.0,
             "max": 1.0,
             "description": "Expression. Raises the inner ends of the brows"
+          },
+          {
+            "name": "Pucker",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Speech. Rounds the lips, as for oo and w"
+          },
+          {
+            "name": "Funnel",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Speech. Flares the lips forwards, as for sh and ch"
+          },
+          {
+            "name": "Wide lips",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Speech. Stretches the mouth sideways, as for ee"
+          },
+          {
+            "name": "Press lips",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Speech. As for m, b and p"
+          },
+          {
+            "name": "Lower lip in",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Speech. Tucks the lower lip under the upper teeth, as for f and v"
+          },
+          {
+            "name": "Tongue up",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Speech. Lifts the tip to the roof of the mouth, as for l, t, d and n"
+          },
+          {
+            "name": "Tongue out",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Speech. Puts the tip between the teeth, as for th. Open the jaw a little too"
           },
           {"name": "Tone", "type": "number", "unit": "factor", "default": 0.22, "min": 0.0, "max": 1.0, "description": "Skin. Pale to dark"},
           {"name": "Warmth", "type": "number", "unit": "factor", "default": 0.5, "min": 0.0, "max": 1.0, "description": "Skin"},

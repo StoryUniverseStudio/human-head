@@ -152,6 +152,76 @@
       "about": "Raises the inner ends of the brows"
     },
     {
+      "name": "Pucker",
+      "as": "pucker",
+      "group": "Speech",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Rounds the lips, as for oo and w"
+    },
+    {
+      "name": "Funnel",
+      "as": "funnel",
+      "group": "Speech",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Flares the lips forwards, as for sh and ch"
+    },
+    {
+      "name": "Wide lips",
+      "as": "wide_lips",
+      "group": "Speech",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Stretches the mouth sideways, as for ee"
+    },
+    {
+      "name": "Press lips",
+      "as": "press_lips",
+      "group": "Speech",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "As for m, b and p"
+    },
+    {
+      "name": "Lower lip in",
+      "as": "lower_lip_in",
+      "group": "Speech",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Tucks the lower lip under the upper teeth, as for f and v"
+    },
+    {
+      "name": "Tongue up",
+      "as": "tongue_up",
+      "group": "Speech",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Lifts the tip to the roof of the mouth, as for l, t, d and n"
+    },
+    {
+      "name": "Tongue out",
+      "as": "tongue_out",
+      "group": "Speech",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Puts the tip between the teeth, as for th. Open the jaw a little too"
+    },
+    {
       "name": "Tone",
       "as": "tone",
       "group": "Skin",
@@ -1411,7 +1481,12 @@
         "Brow up left": "=brow_up_left",
         "Brow up right": "=brow_up_right",
         "Frown": "=frown",
-        "Worry": "=worry"
+        "Worry": "=worry",
+        "Pucker": "=pucker",
+        "Funnel": "=funnel",
+        "Wide lips": "=wide_lips",
+        "Press lips": "=press_lips",
+        "Lower lip in": "=lower_lip_in"
       },
       "materials": {
         "Skin": "Skin"
@@ -1581,7 +1656,9 @@
         "Body": {
           "piece": "body"
         },
-        "Detail": "=detail+1"
+        "Detail": "=detail+1",
+        "Tongue up": "=tongue_up",
+        "Tongue out": "=tongue_out"
       },
       "materials": {
         "Tongue": "Tongue"

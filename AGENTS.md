@@ -28,4 +28,4 @@ An adjustable adult head on a full body for Blender. Its age, proportions, expre
 
 ## Change it
 
-Edit `Human head.json`, then follow the shared guide. Check a blink, a smile, a frown, raised brows and an open jaw, at ages 25 and 90, for both sexes.
+Edit `Human head.json`, then follow the shared guide. Check a blink, a smile, a frown, raised brows, an open jaw and the sounds in the readme, at ages 25 and 90, for both sexes.
