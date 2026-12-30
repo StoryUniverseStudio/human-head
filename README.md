@@ -4,7 +4,7 @@ An adjustable adult head on a full body for Blender. Its age, proportions, expre
 
 ![Three invented people with different faces, skin and hair](images/preview.jpg)
 
-- **117 settings:** age, face shape, skin, eyes, hair and expressions
+- **121 settings:** age, face shape, skin, eyes, hair and expressions
 - **Everything is a separate part** that can be changed or replaced: body, eyes, brows, lashes, teeth, tongue and hair
 - **Three detail levels:** for 4K close-ups, normal shots and backgrounds
 - **CC0:** free for anything, with no credit needed
@@ -25,7 +25,11 @@ Made and tested in Blender 5.3 with Cycles. Older versions haven't been tested.
 
 ## Expressions
 
-![Blinking, looking aside, smiling and opening the jaw](images/expressions.jpg)
+![Blinking, looking aside, and smiling with the lips closed and open](images/expressions.jpg)
+
+![Raised brows, a frown, worry and an open jaw](images/brows.jpg)
+
+They can be mixed, and each side of the face has its own smile and brow.
 
 ## Age
 
@@ -45,7 +49,7 @@ Detail is 1 for Hero, 2 for Standard and 3 for Background. Start with Standard, 
 |---|---|
 | General | Detail, Bust only |
 | Person | Sex, Age |
-| Expression | Blink left, Blink right, Look left, Look up, Smile left, Smile right, Lips apart, Jaw open |
+| Expression | Blink left, Blink right, Look left, Look up, Smile left, Smile right, Lips apart, Jaw open, Brow up left, Brow up right, Frown, Worry |
 | Skin | Tone, Warmth, Redness, Shine, Pores, Blemishes, Skin pattern, Wrinkles, Lip creases |
 | Eyes | Eye spacing, Eye diameter, Pupil, Eye tone, Eye green, Veins, Eye width, Eye opening, Outer corner, Inner corner, Lid fold height, Lid fold depth, Lid fold angle, Inner fold, Eye bags |
 | Hair | Hair tone, Hair redness, Grey hair, Hair amount, Length on top, Length at the sides, Hair volume, Comb direction, Hairline, Temples hair, Hair clumping, Messy hair |
@@ -80,7 +84,7 @@ Most face settings run from -1 to 1, and 0 is average. Left and right are the pe
 ## Limits
 
 - It covers average ancestry and average build only.
-- The smile is a little stiff, and the brows don't move with expressions.
+- The mouth can smile and open, but it can't make the shapes of speech yet.
 - There is one hairstyle, straight and short.
 - It has a full body, but only the head has fine detail. There is no rig and there are no clothes.
 
@@ -120,4 +124,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** brows that move: Brow up left, Brow up right, Frown and Worry. The smile is wider and more natural, so the same Smile value looks different. Uses Human body 1.1.0 and Face detail 1.1.0
 - **1.0.0:** first version

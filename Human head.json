@@ -113,6 +113,45 @@
       "unit": "share"
     },
     {
+      "name": "Brow up left",
+      "as": "brow_up_left",
+      "group": "Expression",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "On the person's own left"
+    },
+    {
+      "name": "Brow up right",
+      "as": "brow_up_right",
+      "group": "Expression",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share"
+    },
+    {
+      "name": "Frown",
+      "as": "frown",
+      "group": "Expression",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Lowers the brows and draws them together"
+    },
+    {
+      "name": "Worry",
+      "as": "worry",
+      "group": "Expression",
+      "default": 0.0,
+      "min": 0,
+      "max": 1,
+      "unit": "share",
+      "about": "Raises the inner ends of the brows"
+    },
+    {
       "name": "Tone",
       "as": "tone",
       "group": "Skin",
@@ -1368,7 +1407,11 @@
         "Uneven cheeks": "=uneven_cheeks",
         "Uneven jaw": "=uneven_jaw",
         "Uneven mouth": "=uneven_mouth",
-        "Uneven nose": "=uneven_nose"
+        "Uneven nose": "=uneven_nose",
+        "Brow up left": "=brow_up_left",
+        "Brow up right": "=brow_up_right",
+        "Frown": "=frown",
+        "Worry": "=worry"
       },
       "materials": {
         "Skin": "Skin"
@@ -1383,7 +1426,11 @@
             "Lip creases": "=lip_creases",
             "Smile left": "=smile_left",
             "Smile right": "=smile_right",
-            "Seed": "=skin_pattern"
+            "Seed": "=skin_pattern",
+            "Brow up left": "=brow_up_left",
+            "Brow up right": "=brow_up_right",
+            "Frown": "=frown",
+            "Worry": "=worry"
           }
         }
       ],
