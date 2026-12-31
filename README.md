@@ -162,8 +162,7 @@ Most face and body settings run from -1 to 1, and 0 is average. Left and right a
 
 - The average build is slim compared with many real people.
 - A baby stands like everyone else, because there's no rig yet.
-- At 1 to 2 years, the lips don't always close fully on an "m".
-- When a child says "f", the teeth can press into the lower lip, or the lip can sit up to 2.5 mm away from them.
+- At about 1 year, and again at about 7, the upper front teeth are missing or only just coming through, so the lower lip can't meet them on an "f".
 - The chest changes from a smooth shape to the adult one in one step at 18.
 - Children's height follows the WHO's medians, [from birth to 5](https://www.who.int/tools/child-growth-standards/standards/length-height-for-age) and [from 5 to 19](https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/height-for-age). Their head size, limb lengths, faces and tooth ages are our own estimates.
 - With mostly African shapes at about 20, an "f" can press the lower lip slightly into the teeth.
@@ -207,6 +206,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.8.1:** when a child says "f" or "v", the lower lip now meets the upper teeth. Nothing else changes. Also removes a wrong note about "m" at 1 to 2 years: the lips do close. Uses Human body 1.6.1
 - **1.8.0:** six more hairstyles: locs, box braids, a ponytail, a bun, a braid and two braids. Adds Tie height. People made with 1.7.0 stay the same. Uses Tied hair 1.0.0 and Loose hair 1.1.0
 - **1.7.0:** adds Hairstyle, with an afro, tight coils, ringlets, waves, a bob, and long straight hair. Short is still the starting style, and people made with 1.6.0 stay the same. Uses Loose hair 1.0.0
 - **1.6.0:** ready-made versions now say how the eyes can turn, and which expressions and lip shapes only the adjustable file has. Made with the newest parts. Nobody looks different
