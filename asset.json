@@ -4,7 +4,7 @@
   "name": "human-head",
   "title": "Human head",
   "description": "An adjustable person for Blender, from birth to 100, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed.",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/human-head",
@@ -20,6 +20,7 @@
       "StoryUniverseStudio/hair": "1.0.1",
       "StoryUniverseStudio/human-body": "1.6.0",
       "StoryUniverseStudio/human-eye": "1.2.0",
+      "StoryUniverseStudio/loose-hair": "1.0.0",
       "StoryUniverseStudio/mouth-tissue": "1.0.1",
       "StoryUniverseStudio/short-hair": "1.0.1",
       "StoryUniverseStudio/skin": "1.0.1",
@@ -27,7 +28,7 @@
       "StoryUniverseStudio/tongue": "1.3.1"
     },
     "build": {
-      "StoryUniverseStudio/asset-format": "1.7.2",
+      "StoryUniverseStudio/asset-format": "1.7.3",
       "StoryUniverseStudio/eye-materials": "1.0.1",
       "StoryUniverseStudio/eyebrow": "1.0.1",
       "StoryUniverseStudio/eyelash": "1.0.1",
@@ -35,6 +36,7 @@
       "StoryUniverseStudio/hair": "1.0.1",
       "StoryUniverseStudio/human-body": "1.6.0",
       "StoryUniverseStudio/human-eye": "1.2.0",
+      "StoryUniverseStudio/loose-hair": "1.0.0",
       "StoryUniverseStudio/mouth-tissue": "1.0.1",
       "StoryUniverseStudio/short-hair": "1.0.1",
       "StoryUniverseStudio/skin": "1.0.1",
@@ -554,6 +556,15 @@
             "max": 2.5,
             "description": "Brows and lashes"
           },
+          {
+            "name": "Hairstyle",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 6,
+            "choices": ["Short", "Afro", "Tight coils", "Ringlets", "Waves", "Bob", "Long and straight"],
+            "description": "Hair. Length on top, Length at the sides, Comb direction, Hair clumping and Messy hair are for Short. Loose hair length, Parting, Swept back, Curl size and Frizz are for the others. 0 Short, 1 Afro, 2 Tight coils, 3 Ringlets, 4 Waves, 5 Bob, 6 Long and straight"
+          },
           {"name": "Hair amount", "type": "number", "default": 1.0, "min": 0.0, "max": 1.5, "description": "Hair. 0 is bald"},
           {"name": "Length on top", "type": "number", "unit": "m", "default": 0.045, "min": 0.003, "max": 0.09, "description": "Hair"},
           {"name": "Length at the sides", "type": "number", "unit": "m", "default": 0.018, "min": 0.002, "max": 0.05, "description": "Hair"},
@@ -587,6 +598,51 @@
           },
           {"name": "Hair clumping", "type": "number", "unit": "factor", "default": 0.65, "min": 0.0, "max": 1.0, "description": "Hair"},
           {"name": "Messy hair", "type": "number", "unit": "factor", "default": 0.55, "min": 0.0, "max": 2.0, "description": "Hair"},
+          {
+            "name": "Loose hair length",
+            "type": "number",
+            "unit": "factor",
+            "default": 1.0,
+            "min": 0.2,
+            "max": 1.8,
+            "description": "Hair. 1 is usual for the style"
+          },
+          {
+            "name": "Parting",
+            "type": "number",
+            "unit": "m",
+            "default": 0.02,
+            "min": -0.05,
+            "max": 0.05,
+            "description": "Hair. Where it parts. Positive is towards the person's own left"
+          },
+          {
+            "name": "Swept back",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Hair. 0 is usual for the style. 1 combs it straight back, with little parting"
+          },
+          {
+            "name": "Curl size",
+            "type": "number",
+            "unit": "factor",
+            "default": 1.0,
+            "min": 0.5,
+            "max": 2.0,
+            "description": "Hair. 1 is usual for the style"
+          },
+          {
+            "name": "Frizz",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Hair. 0 is usual for the style"
+          },
           {
             "name": "Lash length",
             "type": "number",

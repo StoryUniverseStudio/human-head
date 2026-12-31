@@ -21,6 +21,7 @@ An adjustable person for Blender, from birth to 100, with a detailed head and a 
 - **Under 18,** Height is still the adult height, and a child gets the share for their age. The milk teeth piece shows below 11.5. The body is plain, and the bust settings do nothing. Keep it that way.
 - **Left and right** are the person's own.
 - **Ready-made versions** can only turn their eyes. `Human head, left eye` and `Human head, right eye` have a `motion` property with the limits, and the lids don't follow. Every other expression is listed in `motion_lost`, and needs the adjustable file.
+- **Hair:** `Human head, hair` is the short style and `Human head, loose hair` is all the others. Hairstyle shows one and hides the other, so check both when you look for hair.
 - **Several people** can share one file. Link the collection more than once and make each a library override. Each keeps its own settings.
 
 ## Known traps
@@ -32,4 +33,4 @@ An adjustable person for Blender, from birth to 100, with a detailed head and a 
 
 ## Change it
 
-Edit `Human head.json`, then follow the shared guide. Check a blink, a smile, a frown, raised brows, an open jaw and the sounds in the readme, at ages 0, 1, 2, 8, 18 and 100, for both sexes, with lean and heavy builds and each ancestry.
+Edit `Human head.json`, then follow the shared guide. Check a blink, a smile, a frown, raised brows, an open jaw and the sounds in the readme, at ages 0, 1, 2, 8, 18 and 100, for both sexes, with lean and heavy builds and each ancestry. Check every Hairstyle too.

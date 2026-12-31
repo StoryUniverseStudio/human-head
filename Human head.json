@@ -10,6 +10,7 @@
   "hair": "github:StoryUniverseStudio/hair",
   "human-body": "github:StoryUniverseStudio/human-body",
   "human-eye": "github:StoryUniverseStudio/human-eye",
+  "loose-hair": "github:StoryUniverseStudio/loose-hair",
   "mouth-tissue": "github:StoryUniverseStudio/mouth-tissue",
   "short-hair": "github:StoryUniverseStudio/short-hair",
   "skin": "github:StoryUniverseStudio/skin",
@@ -360,7 +361,9 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "On the person's own left", "motion_lost": true},
+   "about": "On the person's own left",
+   "motion_lost": true
+  },
   {
    "name": "Blink right",
    "as": "blink_right",
@@ -368,7 +371,9 @@
    "default": 0.0,
    "min": 0,
    "max": 1,
-   "unit": "share", "motion_lost": true},
+   "unit": "share",
+   "motion_lost": true
+  },
   {
    "name": "Look left",
    "as": "look_left",
@@ -377,7 +382,9 @@
    "min": -0.7,
    "max": 0.7,
    "unit": "rad",
-   "about": "Towards the person's own left", "motion": true},
+   "about": "Towards the person's own left",
+   "motion": true
+  },
   {
    "name": "Look up",
    "as": "look_up",
@@ -385,7 +392,9 @@
    "default": 0.0,
    "min": -0.6,
    "max": 0.6,
-   "unit": "rad", "motion": true},
+   "unit": "rad",
+   "motion": true
+  },
   {
    "name": "Smile left",
    "as": "smile_left",
@@ -393,7 +402,9 @@
    "default": 0.0,
    "min": 0,
    "max": 1,
-   "unit": "share", "motion_lost": true},
+   "unit": "share",
+   "motion_lost": true
+  },
   {
    "name": "Smile right",
    "as": "smile_right",
@@ -401,7 +412,9 @@
    "default": 0.0,
    "min": 0,
    "max": 1,
-   "unit": "share", "motion_lost": true},
+   "unit": "share",
+   "motion_lost": true
+  },
   {
    "name": "Lips apart",
    "as": "lips_apart",
@@ -409,7 +422,9 @@
    "default": 0.0,
    "min": 0,
    "max": 1,
-   "unit": "share", "motion_lost": true},
+   "unit": "share",
+   "motion_lost": true
+  },
   {
    "name": "Jaw open",
    "as": "jaw_open",
@@ -417,7 +432,9 @@
    "default": 0.0,
    "min": 0,
    "max": 1,
-   "unit": "share", "motion_lost": true},
+   "unit": "share",
+   "motion_lost": true
+  },
   {
    "name": "Brow up left",
    "as": "brow_up_left",
@@ -426,7 +443,9 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "On the person's own left", "motion_lost": true},
+   "about": "On the person's own left",
+   "motion_lost": true
+  },
   {
    "name": "Brow up right",
    "as": "brow_up_right",
@@ -434,7 +453,9 @@
    "default": 0.0,
    "min": 0,
    "max": 1,
-   "unit": "share", "motion_lost": true},
+   "unit": "share",
+   "motion_lost": true
+  },
   {
    "name": "Frown",
    "as": "frown",
@@ -443,7 +464,9 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "Lowers the brows and draws them together", "motion_lost": true},
+   "about": "Lowers the brows and draws them together",
+   "motion_lost": true
+  },
   {
    "name": "Worry",
    "as": "worry",
@@ -452,7 +475,9 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "Raises the inner ends of the brows", "motion_lost": true},
+   "about": "Raises the inner ends of the brows",
+   "motion_lost": true
+  },
   {
    "name": "Pucker",
    "as": "pucker",
@@ -461,7 +486,9 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "Rounds the lips, as for oo and w", "motion_lost": true},
+   "about": "Rounds the lips, as for oo and w",
+   "motion_lost": true
+  },
   {
    "name": "Funnel",
    "as": "funnel",
@@ -470,7 +497,9 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "Flares the lips forwards, as for sh and ch", "motion_lost": true},
+   "about": "Flares the lips forwards, as for sh and ch",
+   "motion_lost": true
+  },
   {
    "name": "Wide lips",
    "as": "wide_lips",
@@ -479,7 +508,9 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "Stretches the mouth sideways, as for ee", "motion_lost": true},
+   "about": "Stretches the mouth sideways, as for ee",
+   "motion_lost": true
+  },
   {
    "name": "Press lips",
    "as": "press_lips",
@@ -488,7 +519,9 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "As for m, b and p", "motion_lost": true},
+   "about": "As for m, b and p",
+   "motion_lost": true
+  },
   {
    "name": "Lower lip in",
    "as": "lower_lip_in",
@@ -497,7 +530,9 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "Tucks the lower lip under the upper teeth, as for f and v", "motion_lost": true},
+   "about": "Tucks the lower lip under the upper teeth, as for f and v",
+   "motion_lost": true
+  },
   {
    "name": "Tongue up",
    "as": "tongue_up",
@@ -506,7 +541,9 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "Lifts the tip to the roof of the mouth, as for l, t, d and n", "motion_lost": true},
+   "about": "Lifts the tip to the roof of the mouth, as for l, t, d and n",
+   "motion_lost": true
+  },
   {
    "name": "Tongue out",
    "as": "tongue_out",
@@ -515,7 +552,9 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "Puts the tip between the teeth, as for th. Open the jaw a little too", "motion_lost": true},
+   "about": "Puts the tip between the teeth, as for th. Open the jaw a little too",
+   "motion_lost": true
+  },
   {
    "name": "Tone",
    "as": "tone",
@@ -627,7 +666,9 @@
    "default": 0.0035,
    "min": 0.0015,
    "max": 0.008,
-   "unit": "m", "motion_lost": true},
+   "unit": "m",
+   "motion_lost": true
+  },
   {
    "name": "Eye tone",
    "as": "eye_tone",
@@ -799,6 +840,52 @@
    "unit": "share"
   },
   {
+   "name": "Hairstyle",
+   "as": "hairstyle",
+   "default": 0,
+   "min": 0,
+   "max": 6,
+   "group": "Hair",
+   "about": "Length on top, Length at the sides, Comb direction, Hair clumping and Messy hair are for Short. Loose hair length, Parting, Swept back, Curl size and Frizz are for the others",
+   "choices": [
+    {
+     "value": 0,
+     "name": "Short",
+     "id": "short"
+    },
+    {
+     "value": 1,
+     "name": "Afro",
+     "id": "afro"
+    },
+    {
+     "value": 2,
+     "name": "Tight coils",
+     "id": "tight-coils"
+    },
+    {
+     "value": 3,
+     "name": "Ringlets",
+     "id": "ringlets"
+    },
+    {
+     "value": 4,
+     "name": "Waves",
+     "id": "waves"
+    },
+    {
+     "value": 5,
+     "name": "Bob",
+     "id": "bob"
+    },
+    {
+     "value": 6,
+     "name": "Long and straight",
+     "id": "long-and-straight"
+    }
+   ]
+  },
+  {
    "name": "Hair amount",
    "as": "hair_amount",
    "default": 1.0,
@@ -881,6 +968,56 @@
    "max": 2,
    "unit": "share",
    "group": "Hair"
+  },
+  {
+   "name": "Loose hair length",
+   "as": "loose_length",
+   "default": 1.0,
+   "min": 0.2,
+   "max": 1.8,
+   "unit": "share",
+   "group": "Hair",
+   "about": "1 is usual for the style"
+  },
+  {
+   "name": "Parting",
+   "as": "parting",
+   "default": 0.02,
+   "min": -0.05,
+   "max": 0.05,
+   "unit": "m",
+   "group": "Hair",
+   "about": "Where it parts. Positive is towards the person's own left"
+  },
+  {
+   "name": "Swept back",
+   "as": "swept_back",
+   "default": 0.0,
+   "min": -1,
+   "max": 1,
+   "unit": "share",
+   "group": "Hair",
+   "about": "0 is usual for the style. 1 combs it straight back, with little parting"
+  },
+  {
+   "name": "Curl size",
+   "as": "curl_size",
+   "default": 1.0,
+   "min": 0.5,
+   "max": 2.0,
+   "unit": "share",
+   "group": "Hair",
+   "about": "1 is usual for the style"
+  },
+  {
+   "name": "Frizz",
+   "as": "frizz",
+   "default": 0.0,
+   "min": -1,
+   "max": 1,
+   "unit": "share",
+   "group": "Hair",
+   "about": "0 is usual for the style"
   },
   {
    "name": "Lash length",
@@ -1969,7 +2106,25 @@
   "body_eye_y": "=max(stature,0)*eye_stature_more_y+max(-stature,0)*eye_stature_less_y",
   "eye_y": "=eye_base_y+face_grow*(max(head_width,0)*head_width_more_y+max(-head_width,0)*head_width_less_y+max(head_depth,0)*head_depth_more_y+max(-head_depth,0)*head_depth_less_y+max(-eye_bags,0)*eye_bags_less_y)+grow*body_eye_y",
   "eye_base_z": "=(1-sex)*adult_f*((1-old)*eye_female_young_z+old*eye_female_old_z)+sex*adult_m*((1-old)*eye_male_young_z+old*eye_male_old_z)+eye_young_z",
-  "eye_z": "=eye_base_z+face_grow*(max(head_width,0)*head_width_more_z+max(-head_width,0)*head_width_less_z+max(head_height,0)*head_height_more_z+max(-head_height,0)*head_height_less_z+max(-eye_bags,0)*eye_bags_less_z)+grow*body_eye_z"
+  "eye_z": "=eye_base_z+face_grow*(max(head_width,0)*head_width_more_z+max(-head_width,0)*head_width_less_z+max(head_height,0)*head_height_more_z+max(-head_height,0)*head_height_less_z+max(-eye_bags,0)*eye_bags_less_z)+grow*body_eye_z",
+  "is_afro": "=1 if hairstyle==1 else 0",
+  "is_coils": "=1 if hairstyle==2 else 0",
+  "is_ringlets": "=1 if hairstyle==3 else 0",
+  "is_waves": "=1 if hairstyle==4 else 0",
+  "is_bob": "=1 if hairstyle==5 else 0",
+  "is_long": "=1 if hairstyle==6 else 0",
+  "style_length": "=0.075+0.075*is_coils+0.265*is_ringlets+0.345*is_waves+0.195*is_bob+0.475*is_long",
+  "style_layers": "=0.25+0.65*is_coils+0.35*is_ringlets+0.1*is_waves-0.25*is_bob-0.1*is_long",
+  "style_stand_up": "=0+0.92*is_afro+0.22*is_coils+0.08*is_ringlets",
+  "style_volume": "=1+0.6*is_coils+0.6*is_ringlets+0.4*is_waves",
+  "style_swept_back": "=0.45-0.1*is_coils+0.17*is_waves+0.17*is_long",
+  "style_curl": "=1-0.78*is_waves-1*is_bob-1*is_long",
+  "style_curl_size": "=0.012-0.007*is_afro-0.0035*is_coils+0.004*is_ringlets+0.038*is_waves",
+  "style_frizz": "=0.25+0.35*is_afro-0.13*is_coils-0.1*is_ringlets-0.1*is_waves",
+  "style_lock_size": "=0.008-0.004*is_afro-0.0005*is_coils+0.006*is_ringlets+0.012*is_waves",
+  "style_clumping": "=0.6+0.2*is_coils+0.2*is_ringlets",
+  "style_hairs": "=120-50*is_afro-10*is_coils-30*is_ringlets",
+  "loose_grow": "=(0.5+0.5*grow)*(1-0.85*newborn-0.6*baby)"
  },
  "parts": {
   "Human body": "human-body/Human body",
@@ -1980,7 +2135,8 @@
   "Eyelash": "eyelash/Eyelash",
   "Teeth": "teeth/Teeth",
   "Tongue": "tongue/Tongue",
-  "Short hair": "short-hair/Short hair"
+  "Short hair": "short-hair/Short hair",
+  "Loose hair": "loose-hair/Loose hair"
  },
  "materials": {
   "Skin": "skin/Skin",
@@ -2480,6 +2636,41 @@
     "Temples": "=temples_hair",
     "Clumping": "=hair_clumping",
     "Messy": "=messy_hair"
+   },
+   "materials": {
+    "Hair": "Hair"
+   },
+   "properties": {
+    "Hair tone": "=hair_tone",
+    "Hair redness": "=hair_redness",
+    "Grey hair": "=grey_hair"
+   },
+   "show": "=1 if hairstyle<1 else 0"
+  },
+  {
+   "name": "loose hair",
+   "start": "hair",
+   "part": "Loose hair",
+   "show": "=1 if hairstyle>0 else 0",
+   "settings": {
+    "Body": {
+     "piece": "body"
+    },
+    "Detail": "=detail+1",
+    "Hairs": "=style_hairs*hair_amount*(1-0.86*newborn-0.45*baby)",
+    "Length": "=max(0.01,min(0.7,style_length*loose_length*loose_grow))",
+    "Layers": "=style_layers",
+    "Stand up": "=style_stand_up",
+    "Volume": "=min(3,style_volume*hair_volume)",
+    "Parting": "=parting",
+    "Swept back": "=min(1,max(0,style_swept_back+swept_back*(1-style_swept_back if swept_back>0 else style_swept_back)))",
+    "Curl": "=style_curl",
+    "Curl size": "=min(0.05,style_curl_size*curl_size)",
+    "Frizz": "=min(1,max(0,style_frizz+frizz*(1-style_frizz if frizz>0 else style_frizz)))",
+    "Lock size": "=style_lock_size",
+    "Clumping": "=style_clumping",
+    "Hairline": "=hairline",
+    "Temples": "=temples_hair"
    },
    "materials": {
     "Hair": "Hair"
