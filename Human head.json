@@ -360,8 +360,7 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "On the person's own left"
-  },
+   "about": "On the person's own left", "motion_lost": true},
   {
    "name": "Blink right",
    "as": "blink_right",
@@ -369,8 +368,7 @@
    "default": 0.0,
    "min": 0,
    "max": 1,
-   "unit": "share"
-  },
+   "unit": "share", "motion_lost": true},
   {
    "name": "Look left",
    "as": "look_left",
@@ -379,8 +377,7 @@
    "min": -0.7,
    "max": 0.7,
    "unit": "rad",
-   "about": "Towards the person's own left"
-  },
+   "about": "Towards the person's own left", "motion": true},
   {
    "name": "Look up",
    "as": "look_up",
@@ -388,8 +385,7 @@
    "default": 0.0,
    "min": -0.6,
    "max": 0.6,
-   "unit": "rad"
-  },
+   "unit": "rad", "motion": true},
   {
    "name": "Smile left",
    "as": "smile_left",
@@ -397,8 +393,7 @@
    "default": 0.0,
    "min": 0,
    "max": 1,
-   "unit": "share"
-  },
+   "unit": "share", "motion_lost": true},
   {
    "name": "Smile right",
    "as": "smile_right",
@@ -406,8 +401,7 @@
    "default": 0.0,
    "min": 0,
    "max": 1,
-   "unit": "share"
-  },
+   "unit": "share", "motion_lost": true},
   {
    "name": "Lips apart",
    "as": "lips_apart",
@@ -415,8 +409,7 @@
    "default": 0.0,
    "min": 0,
    "max": 1,
-   "unit": "share"
-  },
+   "unit": "share", "motion_lost": true},
   {
    "name": "Jaw open",
    "as": "jaw_open",
@@ -424,8 +417,7 @@
    "default": 0.0,
    "min": 0,
    "max": 1,
-   "unit": "share"
-  },
+   "unit": "share", "motion_lost": true},
   {
    "name": "Brow up left",
    "as": "brow_up_left",
@@ -434,8 +426,7 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "On the person's own left"
-  },
+   "about": "On the person's own left", "motion_lost": true},
   {
    "name": "Brow up right",
    "as": "brow_up_right",
@@ -443,8 +434,7 @@
    "default": 0.0,
    "min": 0,
    "max": 1,
-   "unit": "share"
-  },
+   "unit": "share", "motion_lost": true},
   {
    "name": "Frown",
    "as": "frown",
@@ -453,8 +443,7 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "Lowers the brows and draws them together"
-  },
+   "about": "Lowers the brows and draws them together", "motion_lost": true},
   {
    "name": "Worry",
    "as": "worry",
@@ -463,8 +452,7 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "Raises the inner ends of the brows"
-  },
+   "about": "Raises the inner ends of the brows", "motion_lost": true},
   {
    "name": "Pucker",
    "as": "pucker",
@@ -473,8 +461,7 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "Rounds the lips, as for oo and w"
-  },
+   "about": "Rounds the lips, as for oo and w", "motion_lost": true},
   {
    "name": "Funnel",
    "as": "funnel",
@@ -483,8 +470,7 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "Flares the lips forwards, as for sh and ch"
-  },
+   "about": "Flares the lips forwards, as for sh and ch", "motion_lost": true},
   {
    "name": "Wide lips",
    "as": "wide_lips",
@@ -493,8 +479,7 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "Stretches the mouth sideways, as for ee"
-  },
+   "about": "Stretches the mouth sideways, as for ee", "motion_lost": true},
   {
    "name": "Press lips",
    "as": "press_lips",
@@ -503,8 +488,7 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "As for m, b and p"
-  },
+   "about": "As for m, b and p", "motion_lost": true},
   {
    "name": "Lower lip in",
    "as": "lower_lip_in",
@@ -513,8 +497,7 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "Tucks the lower lip under the upper teeth, as for f and v"
-  },
+   "about": "Tucks the lower lip under the upper teeth, as for f and v", "motion_lost": true},
   {
    "name": "Tongue up",
    "as": "tongue_up",
@@ -523,8 +506,7 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "Lifts the tip to the roof of the mouth, as for l, t, d and n"
-  },
+   "about": "Lifts the tip to the roof of the mouth, as for l, t, d and n", "motion_lost": true},
   {
    "name": "Tongue out",
    "as": "tongue_out",
@@ -533,8 +515,7 @@
    "min": 0,
    "max": 1,
    "unit": "share",
-   "about": "Puts the tip between the teeth, as for th. Open the jaw a little too"
-  },
+   "about": "Puts the tip between the teeth, as for th. Open the jaw a little too", "motion_lost": true},
   {
    "name": "Tone",
    "as": "tone",
@@ -646,8 +627,7 @@
    "default": 0.0035,
    "min": 0.0015,
    "max": 0.008,
-   "unit": "m"
-  },
+   "unit": "m", "motion_lost": true},
   {
    "name": "Eye tone",
    "as": "eye_tone",

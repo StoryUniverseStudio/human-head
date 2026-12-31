@@ -191,6 +191,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.6.0:** ready-made versions now say how the eyes can turn, and which expressions and lip shapes only the adjustable file has. Made with the newest parts. Nobody looks different
 - **1.5.0:** Age now starts at birth. Also fixes the lining of the mouth, which could show through the skin with the jaw wide open or with strong expressions. People made with 1.4.0 otherwise stay the same. Uses Human body 1.5.0, Face detail 1.4.0, Teeth 1.2.0 and Tongue 1.3.0
 - **1.4.0:** Age now starts at 2, with children's proportions and milk teeth. People made with 1.3.0 stay the same. Uses Human body 1.4.0, Face detail 1.3.0, Human eye 1.1.0, Teeth 1.1.0 and Tongue 1.2.0
 - **1.3.0:** adds height, build, ancestry, torso and limb settings, and the fitting mesh. Age now runs from 18 to 100. People made with 1.2.0 stay the same. Uses Human body 1.3.0 and Face detail 1.2.0
