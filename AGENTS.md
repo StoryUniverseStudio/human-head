@@ -1,6 +1,6 @@
 # Human head: notes for AI agents
 
-An adjustable adult for Blender, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed. `README.md` explains it to people.
+An adjustable person for Blender, from age 2 to 100, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed. `README.md` explains it to people.
 
 **Read the [shared guide](https://github.com/StoryUniverseStudio/asset-format/blob/main/AGENT_GUIDE.md) first.** It covers getting, linking, changing and releasing any of our assets. This file covers only what is special about this one.
 
@@ -18,6 +18,7 @@ An adjustable adult for Blender, with a detailed head and a full body. Age, heig
 - **Pieces:** `Human head, <part>`, such as `Human head, body`, `Human head, left eye` and `Human head, hair`.
 - **For clothes and rigs,** set Fitting mesh to 1 and read `Human head, fitting mesh`. While it is 0, Blender does not evaluate it. Its layout is in the `human-body` repository, in `specification/hm08-fit-1.json`.
 - **Height 0** means the average for the sex, with no loss of height with age. Any other value is kept between 1.45 and 2 m.
+- **Under 18,** Height is still the adult height, and a child gets the share for their age. The milk teeth piece shows below 11.5. The body is plain, and the bust settings do nothing. Keep it that way.
 - **Left and right** are the person's own.
 - **Several people** can share one file. Link the collection more than once and make each a library override. Each keeps its own settings.
 
@@ -30,4 +31,4 @@ An adjustable adult for Blender, with a detailed head and a full body. Age, heig
 
 ## Change it
 
-Edit `Human head.json`, then follow the shared guide. Check a blink, a smile, a frown, raised brows, an open jaw and the sounds in the readme, at ages 18 and 100, for both sexes, with lean and heavy builds and each ancestry.
+Edit `Human head.json`, then follow the shared guide. Check a blink, a smile, a frown, raised brows, an open jaw and the sounds in the readme, at ages 2, 8, 18 and 100, for both sexes, with lean and heavy builds and each ancestry.

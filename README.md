@@ -1,10 +1,10 @@
 # Human head
 
-An adjustable adult for Blender, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed.
+An adjustable person for Blender, from age 2 to 100, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed.
 
 ![Three invented people with different faces, skin and hair](images/preview.jpg)
 
-- **157 settings:** age from 18 to 100, height, build, ancestry, face shape, skin, eyes, hair, expressions and speech
+- **157 settings:** age from 2 to 100, height, build, ancestry, face shape, skin, eyes, hair, expressions and speech
 - **Everything is a separate part** that can be changed or replaced: body, eyes, brows, lashes, teeth, tongue and hair
 - **Three detail levels:** for 4K close-ups, normal shots and backgrounds
 - **CC0:** free for anything, with no credit needed
@@ -33,6 +33,12 @@ They can be mixed, and each side of the face has its own smile and brow.
 
 ## Age
 
+![Two people at 2, 4, 7, 12, 16 and 30](images/growing-up.jpg)
+
+![The same two faces at 2, 4, 7, 12, 16 and 30](images/growing-faces.jpg)
+
+One person keeps their own face, build and ancestry as they grow. Milk teeth fall out and adult teeth come in. Under 18 the body is plain, with no anatomical detail.
+
 ![The same face at 30 and at 75](images/age.jpg)
 
 ![The same woman at 18, 40, 65 and 95](images/ageing.jpg)
@@ -47,7 +53,7 @@ The grey bodysuit is only for the pictures. It isn't included.
 
 ![One woman at 1.45, 1.70 and 2 metres](images/height.jpg)
 
-Height is in metres, from 1.45 to 2. At 0 it's the average for the sex. Body fat also fills out the face, unless you turn down Build in the face.
+Height is the adult height in metres, from 1.45 to 2. Children get the right share of it for their age. At 0 it's the average for the sex. Body fat also fills out the face, unless you turn down Build in the face.
 
 ## Ancestry
 
@@ -135,9 +141,12 @@ Most face and body settings run from -1 to 1, and 0 is average. Left and right a
 ## Limits
 
 - The average build is slim compared with many real people.
+- When a child says "f", the teeth can press into the lower lip, or the lip can sit up to 2.5 mm away from them.
+- The chest changes from a smooth shape to the adult one in one step at 18.
+- Children's height follows the [WHO's](https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/height-for-age) medians. Their head size, limb lengths, faces and tooth ages are our own estimates.
 - With mostly African shapes at about 20, an "f" can press the lower lip slightly into the teeth.
 - It doesn't lip-sync by itself. You set or animate the sounds.
-- There is one hairstyle, straight and short.
+- There is one hairstyle, straight and short, for every age.
 - It has a full body, but only the head has fine detail. There is no rig and there are no clothes. Fitting mesh gives a [plain surface](https://github.com/StoryUniverseStudio/human-body#fitting-mesh) for making them, but none have been tried on it yet.
 
 ## Where it comes from
@@ -176,6 +185,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.4.0:** Age now starts at 2, with children's proportions and milk teeth. People made with 1.3.0 stay the same. Uses Human body 1.4.0, Face detail 1.3.0, Human eye 1.1.0, Teeth 1.1.0 and Tongue 1.2.0
 - **1.3.0:** adds height, build, ancestry, torso and limb settings, and the fitting mesh. Age now runs from 18 to 100. People made with 1.2.0 stay the same. Uses Human body 1.3.0 and Face detail 1.2.0
 - **1.2.0:** the mouth can speak. Adds Pucker, Funnel, Wide lips, Press lips, Lower lip in, Tongue up and Tongue out. Uses Human body 1.2.0 and Tongue 1.1.0
 - **1.1.0:** brows that move: Brow up left, Brow up right, Frown and Worry. The smile is wider and more natural, so the same Smile value looks different. Uses Human body 1.1.0 and Face detail 1.1.0

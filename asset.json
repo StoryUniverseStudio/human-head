@@ -3,12 +3,12 @@
   "schema": 1,
   "name": "human-head",
   "title": "Human head",
-  "description": "An adjustable adult for Blender, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed.",
-  "version": "1.3.0",
+  "description": "An adjustable person for Blender, from age 2 to 100, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed.",
+  "version": "1.4.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/human-head",
-  "tags": ["adult", "body", "bust", "character", "face", "head", "human", "person", "portrait"],
+  "tags": ["adult", "body", "bust", "character", "child", "face", "head", "human", "person", "portrait"],
   "thumbnail": "images/thumbnail.jpg",
   "blender": {"tested": "5.3"},
   "dependencies": {
@@ -16,30 +16,30 @@
       "StoryUniverseStudio/eye-materials": "1.0.0",
       "StoryUniverseStudio/eyebrow": "1.0.0",
       "StoryUniverseStudio/eyelash": "1.0.0",
-      "StoryUniverseStudio/face-detail": "1.2.0",
+      "StoryUniverseStudio/face-detail": "1.3.0",
       "StoryUniverseStudio/hair": "1.0.0",
-      "StoryUniverseStudio/human-body": "1.3.0",
-      "StoryUniverseStudio/human-eye": "1.0.0",
+      "StoryUniverseStudio/human-body": "1.4.0",
+      "StoryUniverseStudio/human-eye": "1.1.0",
       "StoryUniverseStudio/mouth-tissue": "1.0.0",
       "StoryUniverseStudio/short-hair": "1.0.0",
       "StoryUniverseStudio/skin": "1.0.0",
-      "StoryUniverseStudio/teeth": "1.0.0",
-      "StoryUniverseStudio/tongue": "1.1.0"
+      "StoryUniverseStudio/teeth": "1.1.0",
+      "StoryUniverseStudio/tongue": "1.2.0"
     },
     "build": {
-      "StoryUniverseStudio/asset-format": "1.6.1",
+      "StoryUniverseStudio/asset-format": "1.6.2",
       "StoryUniverseStudio/eye-materials": "1.0.0",
       "StoryUniverseStudio/eyebrow": "1.0.0",
       "StoryUniverseStudio/eyelash": "1.0.0",
-      "StoryUniverseStudio/face-detail": "1.2.0",
+      "StoryUniverseStudio/face-detail": "1.3.0",
       "StoryUniverseStudio/hair": "1.0.0",
-      "StoryUniverseStudio/human-body": "1.3.0",
-      "StoryUniverseStudio/human-eye": "1.0.0",
+      "StoryUniverseStudio/human-body": "1.4.0",
+      "StoryUniverseStudio/human-eye": "1.1.0",
       "StoryUniverseStudio/mouth-tissue": "1.0.0",
       "StoryUniverseStudio/short-hair": "1.0.0",
       "StoryUniverseStudio/skin": "1.0.0",
-      "StoryUniverseStudio/teeth": "1.0.0",
-      "StoryUniverseStudio/tongue": "1.1.0"
+      "StoryUniverseStudio/teeth": "1.1.0",
+      "StoryUniverseStudio/tongue": "1.2.0"
     }
   },
   "recipes": ["Human head.json"],
@@ -86,7 +86,7 @@
             "max": 1.0,
             "description": "Person. 0 is female, 1 is male, by average proportions"
           },
-          {"name": "Age", "type": "number", "default": 30.0, "min": 18.0, "max": 100.0, "description": "Person. In years"},
+          {"name": "Age", "type": "number", "default": 30.0, "min": 2.0, "max": 100.0, "description": "Person. In years, from 2"},
           {
             "name": "Height",
             "type": "number",
@@ -94,7 +94,7 @@
             "default": 0.0,
             "min": 0.0,
             "max": 2.0,
-            "description": "Person. Standing, as a young adult. People get shorter with age. 0 is the average for the sex, and anything else stays between 1.45 and 2 metres"
+            "description": "Person. Standing, as a young adult. Children are shorter in proportion, and people get shorter with age. 0 is the average for the sex, and anything else stays between 1.45 and 2 metres"
           },
           {
             "name": "Body fat",
@@ -223,7 +223,7 @@
             "default": 0.0,
             "min": -1.0,
             "max": 1.0,
-            "description": "Bust. Women only"
+            "description": "Bust. Women only. Does nothing under 18"
           },
           {
             "name": "Bust firmness",
@@ -232,9 +232,17 @@
             "default": 0.0,
             "min": -1.0,
             "max": 1.0,
-            "description": "Bust. Women only"
+            "description": "Bust. Women only. Does nothing under 18"
           },
-          {"name": "Bust height", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Bust"},
+          {
+            "name": "Bust height",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Bust. Does nothing under 18"
+          },
           {"name": "Arm length", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Limbs"},
           {"name": "Leg length", "type": "number", "unit": "factor", "default": 0.0, "min": -1.0, "max": 1.0, "description": "Limbs"},
           {
@@ -431,7 +439,15 @@
             "max": 0.0092,
             "description": "Eyes. Added to the distance between the eyes"
           },
-          {"name": "Eye diameter", "type": "number", "unit": "m", "default": 0.024, "min": 0.022, "max": 0.026, "description": "Eyes"},
+          {
+            "name": "Eye diameter",
+            "type": "number",
+            "unit": "m",
+            "default": 0.024,
+            "min": 0.022,
+            "max": 0.026,
+            "description": "Eyes. When grown up. A child's is smaller"
+          },
           {"name": "Pupil", "type": "number", "unit": "m", "default": 0.0035, "min": 0.0015, "max": 0.008, "description": "Eyes"},
           {
             "name": "Eye tone",
