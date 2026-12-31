@@ -1,10 +1,10 @@
 # Human head
 
-An adjustable person for Blender, from age 2 to 100, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed.
+An adjustable person for Blender, from birth to 100, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed.
 
 ![Three invented people with different faces, skin and hair](images/preview.jpg)
 
-- **157 settings:** age from 2 to 100, height, build, ancestry, face shape, skin, eyes, hair, expressions and speech
+- **157 settings:** age from birth to 100, height, build, ancestry, face shape, skin, eyes, hair, expressions and speech
 - **Everything is a separate part** that can be changed or replaced: body, eyes, brows, lashes, teeth, tongue and hair
 - **Three detail levels:** for 4K close-ups, normal shots and backgrounds
 - **CC0:** free for anything, with no credit needed
@@ -37,7 +37,11 @@ They can be mixed, and each side of the face has its own smile and brow.
 
 ![The same two faces at 2, 4, 7, 12, 16 and 30](images/growing-faces.jpg)
 
-One person keeps their own face, build and ancestry as they grow. Milk teeth fall out and adult teeth come in. Under 18 the body is plain, with no anatomical detail.
+![Two people at birth, 3 months, 6 months, 1 year and 2 years](images/first-years.jpg)
+
+![The same two faces at birth, 3 months, 6 months, 1 year and 2 years](images/first-faces.jpg)
+
+Age is in years, so 0.5 is six months. One person keeps their own face, build and ancestry as they grow. A newborn has fine, thin hair and bare gums, and the first milk teeth come in from about seven months. Later, milk teeth fall out and adult teeth come in. Under 18 the body is plain, with no anatomical detail.
 
 ![The same face at 30 and at 75](images/age.jpg)
 
@@ -141,9 +145,11 @@ Most face and body settings run from -1 to 1, and 0 is average. Left and right a
 ## Limits
 
 - The average build is slim compared with many real people.
+- A baby stands like everyone else, because there's no rig yet.
+- At 1 to 2 years, the lips don't always close fully on an "m".
 - When a child says "f", the teeth can press into the lower lip, or the lip can sit up to 2.5 mm away from them.
 - The chest changes from a smooth shape to the adult one in one step at 18.
-- Children's height follows the [WHO's](https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/height-for-age) medians. Their head size, limb lengths, faces and tooth ages are our own estimates.
+- Children's height follows the WHO's medians, [from birth to 5](https://www.who.int/tools/child-growth-standards/standards/length-height-for-age) and [from 5 to 19](https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/height-for-age). Their head size, limb lengths, faces and tooth ages are our own estimates.
 - With mostly African shapes at about 20, an "f" can press the lower lip slightly into the teeth.
 - It doesn't lip-sync by itself. You set or animate the sounds.
 - There is one hairstyle, straight and short, for every age.
@@ -185,6 +191,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.5.0:** Age now starts at birth. Also fixes the lining of the mouth, which could show through the skin with the jaw wide open or with strong expressions. People made with 1.4.0 otherwise stay the same. Uses Human body 1.5.0, Face detail 1.4.0, Teeth 1.2.0 and Tongue 1.3.0
 - **1.4.0:** Age now starts at 2, with children's proportions and milk teeth. People made with 1.3.0 stay the same. Uses Human body 1.4.0, Face detail 1.3.0, Human eye 1.1.0, Teeth 1.1.0 and Tongue 1.2.0
 - **1.3.0:** adds height, build, ancestry, torso and limb settings, and the fitting mesh. Age now runs from 18 to 100. People made with 1.2.0 stay the same. Uses Human body 1.3.0 and Face detail 1.2.0
 - **1.2.0:** the mouth can speak. Adds Pucker, Funnel, Wide lips, Press lips, Lower lip in, Tongue up and Tongue out. Uses Human body 1.2.0 and Tongue 1.1.0

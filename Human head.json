@@ -75,9 +75,9 @@
    "as": "age",
    "group": "Person",
    "default": 30.0,
-   "min": 2,
+   "min": 0,
    "max": 100,
-   "about": "In years, from 2"
+   "about": "In years, from birth. 0.5 is six months"
   },
   {
    "name": "Height",
@@ -1868,26 +1868,109 @@
    "object": "Human body",
    "property": "Eye, male child",
    "index": 2
+  },
+  "eye_female_newborn_x": {
+   "from": "human-body/Human body",
+   "object": "Human body",
+   "property": "Eye, female newborn",
+   "index": 0
+  },
+  "eye_female_newborn_y": {
+   "from": "human-body/Human body",
+   "object": "Human body",
+   "property": "Eye, female newborn",
+   "index": 1
+  },
+  "eye_female_newborn_z": {
+   "from": "human-body/Human body",
+   "object": "Human body",
+   "property": "Eye, female newborn",
+   "index": 2
+  },
+  "eye_male_newborn_x": {
+   "from": "human-body/Human body",
+   "object": "Human body",
+   "property": "Eye, male newborn",
+   "index": 0
+  },
+  "eye_male_newborn_y": {
+   "from": "human-body/Human body",
+   "object": "Human body",
+   "property": "Eye, male newborn",
+   "index": 1
+  },
+  "eye_male_newborn_z": {
+   "from": "human-body/Human body",
+   "object": "Human body",
+   "property": "Eye, male newborn",
+   "index": 2
+  },
+  "eye_female_baby_x": {
+   "from": "human-body/Human body",
+   "object": "Human body",
+   "property": "Eye, female baby",
+   "index": 0
+  },
+  "eye_female_baby_y": {
+   "from": "human-body/Human body",
+   "object": "Human body",
+   "property": "Eye, female baby",
+   "index": 1
+  },
+  "eye_female_baby_z": {
+   "from": "human-body/Human body",
+   "object": "Human body",
+   "property": "Eye, female baby",
+   "index": 2
+  },
+  "eye_male_baby_x": {
+   "from": "human-body/Human body",
+   "object": "Human body",
+   "property": "Eye, male baby",
+   "index": 0
+  },
+  "eye_male_baby_y": {
+   "from": "human-body/Human body",
+   "object": "Human body",
+   "property": "Eye, male baby",
+   "index": 1
+  },
+  "eye_male_baby_z": {
+   "from": "human-body/Human body",
+   "object": "Human body",
+   "property": "Eye, male baby",
+   "index": 2
   }
  },
  "worked_out": {
   "old": "=max(0,(age-25)/65)",
-  "grow_f": "=1 if age>=18 else 0.53+0.045*min(3,max(0,age-2))+0.04*min(3,max(0,age-5))+0.033333*min(3,max(0,age-8))+0.039*min(2,max(0,age-11))+0.0135*min(2,max(0,age-13))+0.003333*min(3,max(0,age-15))",
-  "toddler_f": "=max(0,(0.785-grow_f)/0.255)",
+  "small_f": "=0.0761*min(1,max(0,2-age))+0.1018*min(0.5,max(0,1-age))+0.1452*min(0.25,max(0,0.5-age))+0.2616*min(0.25,max(0,0.25-age))",
+  "grow_f": "=1 if age>=18 else 0.53-small_f+0.045*min(3,max(0,age-2))+0.04*min(3,max(0,age-5))+0.033333*min(3,max(0,age-8))+0.039*min(2,max(0,age-11))+0.0135*min(2,max(0,age-13))+0.003333*min(3,max(0,age-15))",
+  "toddler_f": "=max(0,(0.785-grow_f)/0.255) if age>=2 else max(0,(grow_f-0.4539)/0.0761)",
+  "newborn_f": "=0 if age>=2 else max(0,(0.4539-grow_f)/0.1526)",
+  "baby_f": "=0 if age>=2 else max(0,1-toddler_f-newborn_f)",
   "adult_f": "=1 if age>=18 else max(0,(grow_f-0.785)/0.215)",
-  "child_f": "=0 if age>=18 else max(0,1-toddler_f-adult_f)",
-  "grow_m": "=1 if age>=18 else 0.495+0.041667*min(3,max(0,age-2))+0.035*min(3,max(0,age-5))+0.028333*min(3,max(0,age-8))+0.0375*min(2,max(0,age-11))+0.0385*min(2,max(0,age-13))+0.012667*min(3,max(0,age-15))",
-  "toddler_m": "=max(0,(0.725-grow_m)/0.23)",
+  "child_f": "=0 if age>=18 else 0 if age<2 else max(0,1-toddler_f-adult_f)",
+  "small_m": "=0.065*min(1,max(0,2-age))+0.0922*min(0.5,max(0,1-age))+0.1404*min(0.25,max(0,0.5-age))+0.2624*min(0.25,max(0,0.25-age))",
+  "grow_m": "=1 if age>=18 else 0.495-small_m+0.041667*min(3,max(0,age-2))+0.035*min(3,max(0,age-5))+0.028333*min(3,max(0,age-8))+0.0375*min(2,max(0,age-11))+0.0385*min(2,max(0,age-13))+0.012667*min(3,max(0,age-15))",
+  "toddler_m": "=max(0,(0.725-grow_m)/0.23) if age>=2 else max(0,(grow_m-0.43)/0.065)",
+  "newborn_m": "=0 if age>=2 else max(0,(0.43-grow_m)/0.1468)",
+  "baby_m": "=0 if age>=2 else max(0,1-toddler_m-newborn_m)",
   "adult_m": "=1 if age>=18 else max(0,(grow_m-0.725)/0.275)",
-  "child_m": "=0 if age>=18 else max(0,1-toddler_m-adult_m)",
+  "child_m": "=0 if age>=18 else 0 if age<2 else max(0,1-toddler_m-adult_m)",
+  "newborn": "=(1-sex)*newborn_f+sex*newborn_m",
+  "baby": "=(1-sex)*baby_f+sex*baby_m",
   "toddler": "=(1-sex)*toddler_f+sex*toddler_m",
   "child": "=(1-sex)*child_f+sex*child_m",
   "grow": "=(1-sex)*grow_f+sex*grow_m",
-  "face_grow": "=1-0.4*toddler-0.15*child",
-  "eye_grow": "=1-0.125*toddler-0.041667*child",
-  "eye_young_x": "=(1-sex)*(toddler_f*eye_female_toddler_x)+(1-sex)*(child_f*eye_female_child_x)+sex*(toddler_m*eye_male_toddler_x)+sex*(child_m*eye_male_child_x)",
-  "eye_young_y": "=(1-sex)*(toddler_f*eye_female_toddler_y)+(1-sex)*(child_f*eye_female_child_y)+sex*(toddler_m*eye_male_toddler_y)+sex*(child_m*eye_male_child_y)",
-  "eye_young_z": "=(1-sex)*(toddler_f*eye_female_toddler_z)+(1-sex)*(child_f*eye_female_child_z)+sex*(toddler_m*eye_male_toddler_z)+sex*(child_m*eye_male_child_z)",
+  "face_grow": "=1-0.4*toddler-0.15*child-0.55*baby-0.65*newborn",
+  "eye_grow": "=1-0.125*toddler-0.041667*child-0.166667*baby-0.291667*newborn",
+  "eye_baby_x": "=(1-sex)*(baby_f*eye_female_baby_x+newborn_f*eye_female_newborn_x)+sex*(baby_m*eye_male_baby_x+newborn_m*eye_male_newborn_x)",
+  "eye_young_x": "=(1-sex)*(toddler_f*eye_female_toddler_x)+(1-sex)*(child_f*eye_female_child_x)+sex*(toddler_m*eye_male_toddler_x)+sex*(child_m*eye_male_child_x)+eye_baby_x",
+  "eye_baby_y": "=(1-sex)*(baby_f*eye_female_baby_y+newborn_f*eye_female_newborn_y)+sex*(baby_m*eye_male_baby_y+newborn_m*eye_male_newborn_y)",
+  "eye_young_y": "=(1-sex)*(toddler_f*eye_female_toddler_y)+(1-sex)*(child_f*eye_female_child_y)+sex*(toddler_m*eye_male_toddler_y)+sex*(child_m*eye_male_child_y)+eye_baby_y",
+  "eye_baby_z": "=(1-sex)*(baby_f*eye_female_baby_z+newborn_f*eye_female_newborn_z)+sex*(baby_m*eye_male_baby_z+newborn_m*eye_male_newborn_z)",
+  "eye_young_z": "=(1-sex)*(toddler_f*eye_female_toddler_z)+(1-sex)*(child_f*eye_female_child_z)+sex*(toddler_m*eye_male_toddler_z)+sex*(child_m*eye_male_child_z)+eye_baby_z",
   "usual_height": "=(1-sex)*height_female_young+sex*height_male_young+max(leg_length,0)*height_leg_length_more+max(-leg_length,0)*height_leg_length_less+max(head_height,0)*height_head_height_more+max(-head_height,0)*height_head_height_less",
   "torso_change": "=max(torso_length,0)*height_torso_length_more+max(-torso_length,0)*height_torso_length_less",
   "lost": "=(0.08*(1-sex)+0.05*sex)*((min(age,85)-30)/50)*((min(age,85)-30)/50) if min(adult_height*1000,age-30)>0 else 0",
@@ -2061,7 +2144,8 @@
     "Hand size": "=hand_size",
     "Foot size": "=foot_size",
     "Bust size": "=bust_size",
-    "Bust firmness": "=bust_firmness"
+    "Bust firmness": "=bust_firmness",
+    "Cornea width": "=0.0117-0.0017*newborn"
    },
    "materials": {
     "Skin": "Skin"
@@ -2205,7 +2289,8 @@
     "Hand size": "=hand_size",
     "Foot size": "=foot_size",
     "Bust size": "=bust_size",
-    "Bust firmness": "=bust_firmness"
+    "Bust firmness": "=bust_firmness",
+    "Cornea width": "=0.0117-0.0017*newborn"
    },
    "properties": {
     "Tone": "=tone",
@@ -2254,7 +2339,8 @@
    "settings": {
     "Detail": "=detail+1",
     "Diameter": "=eye_diameter*eye_grow",
-    "Pupil": "=pupil"
+    "Pupil": "=pupil",
+    "Cornea width": "=0.0117-0.0017*newborn"
    },
    "materials": {
     "Sclera": "Eye white",
@@ -2292,16 +2378,16 @@
      "piece": "body"
     },
     "Detail": "=detail+1",
-    "Hairs": "=brow_hairs*max(0.4,1.2*face_grow-0.2)",
-    "Thickness": "=brow_thickness*(0.4+0.6*face_grow)",
+    "Hairs": "=(brow_hairs*max(0.4,1.2*face_grow-0.2))*(1-0.5*newborn-0.25*baby)",
+    "Thickness": "=(brow_thickness*(0.4+0.6*face_grow))*(1-0.3*newborn-0.1*baby)",
     "Arch": "=brow_arch",
-    "Hair length": "=0.0085*max(0.6,1.1*face_grow-0.1)"
+    "Hair length": "=(0.0085*max(0.6,1.1*face_grow-0.1))*(1-0.45*newborn-0.2*baby)"
    },
    "materials": {
     "Hair": "Hair"
    },
    "properties": {
-    "Hair tone": "=hair_tone",
+    "Hair tone": "=hair_tone*(1-0.5*newborn-0.25*baby)",
     "Hair redness": "=hair_redness",
     "Grey hair": "=grey_hair"
    }
@@ -2315,7 +2401,7 @@
      "piece": "body"
     },
     "Detail": "=detail+1",
-    "Length": "=lash_length*(0.4+0.6*face_grow)"
+    "Length": "=(lash_length*(0.4+0.6*face_grow))*(1-0.35*newborn-0.1*baby)"
    },
    "materials": {
     "Hair": "Hair"
@@ -2405,9 +2491,9 @@
      "piece": "body"
     },
     "Detail": "=detail+1",
-    "Hairs": "=180*hair_amount",
-    "Length on top": "=length_on_top",
-    "Length at the sides": "=length_at_the_sides",
+    "Hairs": "=(180*hair_amount)*(1-0.86*newborn-0.45*baby)",
+    "Length on top": "=(length_on_top)*(1-0.76*newborn-0.4*baby)",
+    "Length at the sides": "=(length_at_the_sides)*(1-0.7*newborn-0.4*baby)",
     "Volume": "=hair_volume",
     "Comb direction": "=comb_direction",
     "Hairline": "=hairline",

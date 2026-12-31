@@ -1,6 +1,6 @@
 # Human head: notes for AI agents
 
-An adjustable person for Blender, from age 2 to 100, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed. `README.md` explains it to people.
+An adjustable person for Blender, from birth to 100, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed. `README.md` explains it to people.
 
 **Read the [shared guide](https://github.com/StoryUniverseStudio/asset-format/blob/main/AGENT_GUIDE.md) first.** It covers getting, linking, changing and releasing any of our assets. This file covers only what is special about this one.
 
@@ -31,4 +31,4 @@ An adjustable person for Blender, from age 2 to 100, with a detailed head and a 
 
 ## Change it
 
-Edit `Human head.json`, then follow the shared guide. Check a blink, a smile, a frown, raised brows, an open jaw and the sounds in the readme, at ages 2, 8, 18 and 100, for both sexes, with lean and heavy builds and each ancestry.
+Edit `Human head.json`, then follow the shared guide. Check a blink, a smile, a frown, raised brows, an open jaw and the sounds in the readme, at ages 0, 1, 2, 8, 18 and 100, for both sexes, with lean and heavy builds and each ancestry.
