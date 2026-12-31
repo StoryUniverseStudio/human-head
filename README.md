@@ -4,7 +4,7 @@ An adjustable person for Blender, from birth to 100, with a detailed head and a 
 
 ![Three invented people with different faces, skin and hair](images/preview.jpg)
 
-- **164 settings:** age from birth to 100, height, build, ancestry, face shape, skin, eyes, hair, expressions and speech
+- **165 settings:** age from birth to 100, height, build, ancestry, face shape, skin, eyes, hair, expressions and speech
 - **Everything is a separate part** that can be changed or replaced: body, eyes, brows, lashes, teeth, tongue and hair
 - **Three detail levels:** for 4K close-ups, normal shots and backgrounds
 - **CC0:** free for anything, with no credit needed
@@ -53,12 +53,15 @@ If you set a Height, people also get shorter with age.
 
 ![Short, afro, tight coils, ringlets, waves, a bob, long and straight, and shorter grey waves](images/hairstyles.jpg)
 
-Hairstyle is 0 for Short, 1 for Afro, 2 for Tight coils, 3 for Ringlets, 4 for Waves, 5 for Bob, and 6 for Long and straight. Every style works at every age, and with any hair colour.
+![Locs, box braids, a ponytail, a bun, one braid, two braids, a bun on top, and a low ponytail](images/hairstyles-2.jpg)
+
+Hairstyle is 0 for Short, 1 for Afro, 2 for Tight coils, 3 for Ringlets, 4 for Waves, 5 for Bob, 6 for Long and straight, 7 for Locs, 8 for Box braids, 9 for Ponytail, 10 for Bun, 11 for Braid, and 12 for Two braids. Every style works at every age, and with any hair colour.
 
 - **Short** uses Length on top, Length at the sides, Comb direction, Hair clumping and Messy hair.
-- **The others** use Loose hair length, Parting, Swept back, Curl size and Frizz.
+- **Untied styles** use Loose hair length, Parting, Swept back, Curl size and Frizz.
+- **Tied styles** use Tie height, Loose hair length for what comes after the tie, and Frizz for how messy it is. Parting moves the line between two braids.
 
-Loose hair rests on the shoulders. To rest it on clothes too, choose them under Clothes in the modifier of the loose hair piece.
+Loose hair rests on the shoulders. To rest it on clothes too, choose them under Clothes in the modifier of the loose hair or tied hair piece.
 
 ## Build and height
 
@@ -124,7 +127,7 @@ They mix with smiles, frowns and raised brows.
 | Speech | Pucker, Funnel, Wide lips, Press lips, Lower lip in, Tongue up, Tongue out |
 | Skin | Tone, Warmth, Redness, Shine, Pores, Blemishes, Skin pattern, Wrinkles, Lip creases |
 | Eyes | Eye spacing, Eye diameter, Pupil, Eye tone, Eye green, Veins, Eye width, Eye opening, Outer corner, Inner corner, Lid fold height, Lid fold depth, Lid fold angle, Inner fold, Eye bags |
-| Hair | Hair tone, Hair redness, Grey hair, Hairstyle, Hair amount, Length on top, Length at the sides, Hair volume, Comb direction, Hairline, Temples hair, Hair clumping, Messy hair, Loose hair length, Parting, Swept back, Curl size, Frizz |
+| Hair | Hair tone, Hair redness, Grey hair, Hairstyle, Hair amount, Length on top, Length at the sides, Hair volume, Comb direction, Hairline, Temples hair, Hair clumping, Messy hair, Loose hair length, Parting, Swept back, Curl size, Frizz, Tie height |
 | Brows and lashes | Brow hairs, Brow thickness, Brow arch, Lash length |
 | Teeth | Whiteness, Crooked teeth |
 | Head | Head width, Head height, Head depth, Fullness, Oval, Round, Square, Rectangular, Triangular, Inverted triangular, Diamond |
@@ -152,6 +155,7 @@ Most face and body settings run from -1 to 1, and 0 is average. Left and right a
 - [Short hair](https://github.com/StoryUniverseStudio/short-hair)
 - [Skin](https://github.com/StoryUniverseStudio/skin)
 - [Teeth](https://github.com/StoryUniverseStudio/teeth)
+- [Tied hair](https://github.com/StoryUniverseStudio/tied-hair)
 - [Tongue](https://github.com/StoryUniverseStudio/tongue)
 
 ## Limits
@@ -164,7 +168,7 @@ Most face and body settings run from -1 to 1, and 0 is average. Left and right a
 - Children's height follows the WHO's medians, [from birth to 5](https://www.who.int/tools/child-growth-standards/standards/length-height-for-age) and [from 5 to 19](https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/height-for-age). Their head size, limb lengths, faces and tooth ages are our own estimates.
 - With mostly African shapes at about 20, an "f" can press the lower lip slightly into the teeth.
 - It doesn't lip-sync by itself. You set or animate the sounds.
-- Hair is short or worn loose. There are no ponytails, buns, braids or locs yet, and hair doesn't move with wind or motion.
+- Hair doesn't move with wind or motion. There are no cornrows or French braids yet.
 - It has a full body, but only the head has fine detail. There is no rig and there are no clothes. Fitting mesh gives a [plain surface](https://github.com/StoryUniverseStudio/human-body#fitting-mesh) for making them, but none have been tried on it yet.
 
 ## Where it comes from
@@ -203,6 +207,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.8.0:** six more hairstyles: locs, box braids, a ponytail, a bun, a braid and two braids. Adds Tie height. People made with 1.7.0 stay the same. Uses Tied hair 1.0.0 and Loose hair 1.1.0
 - **1.7.0:** adds Hairstyle, with an afro, tight coils, ringlets, waves, a bob, and long straight hair. Short is still the starting style, and people made with 1.6.0 stay the same. Uses Loose hair 1.0.0
 - **1.6.0:** ready-made versions now say how the eyes can turn, and which expressions and lip shapes only the adjustable file has. Made with the newest parts. Nobody looks different
 - **1.5.0:** Age now starts at birth. Also fixes the lining of the mouth, which could show through the skin with the jaw wide open or with strong expressions. People made with 1.4.0 otherwise stay the same. Uses Human body 1.5.0, Face detail 1.4.0, Teeth 1.2.0 and Tongue 1.3.0

@@ -4,7 +4,7 @@
   "name": "human-head",
   "title": "Human head",
   "description": "An adjustable person for Blender, from birth to 100, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed.",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/human-head",
@@ -20,11 +20,12 @@
       "StoryUniverseStudio/hair": "1.0.1",
       "StoryUniverseStudio/human-body": "1.6.0",
       "StoryUniverseStudio/human-eye": "1.2.0",
-      "StoryUniverseStudio/loose-hair": "1.0.0",
+      "StoryUniverseStudio/loose-hair": "1.1.0",
       "StoryUniverseStudio/mouth-tissue": "1.0.1",
       "StoryUniverseStudio/short-hair": "1.0.1",
       "StoryUniverseStudio/skin": "1.0.1",
       "StoryUniverseStudio/teeth": "1.2.1",
+      "StoryUniverseStudio/tied-hair": "1.0.0",
       "StoryUniverseStudio/tongue": "1.3.1"
     },
     "build": {
@@ -36,11 +37,12 @@
       "StoryUniverseStudio/hair": "1.0.1",
       "StoryUniverseStudio/human-body": "1.6.0",
       "StoryUniverseStudio/human-eye": "1.2.0",
-      "StoryUniverseStudio/loose-hair": "1.0.0",
+      "StoryUniverseStudio/loose-hair": "1.1.0",
       "StoryUniverseStudio/mouth-tissue": "1.0.1",
       "StoryUniverseStudio/short-hair": "1.0.1",
       "StoryUniverseStudio/skin": "1.0.1",
       "StoryUniverseStudio/teeth": "1.2.1",
+      "StoryUniverseStudio/tied-hair": "1.0.0",
       "StoryUniverseStudio/tongue": "1.3.1"
     }
   },
@@ -561,9 +563,23 @@
             "type": "integer",
             "default": 0,
             "min": 0,
-            "max": 6,
-            "choices": ["Short", "Afro", "Tight coils", "Ringlets", "Waves", "Bob", "Long and straight"],
-            "description": "Hair. Length on top, Length at the sides, Comb direction, Hair clumping and Messy hair are for Short. Loose hair length, Parting, Swept back, Curl size and Frizz are for the others. 0 Short, 1 Afro, 2 Tight coils, 3 Ringlets, 4 Waves, 5 Bob, 6 Long and straight"
+            "max": 12,
+            "choices": [
+              "Short",
+              "Afro",
+              "Tight coils",
+              "Ringlets",
+              "Waves",
+              "Bob",
+              "Long and straight",
+              "Locs",
+              "Box braids",
+              "Ponytail",
+              "Bun",
+              "Braid",
+              "Two braids"
+            ],
+            "description": "Hair. Length on top, Length at the sides, Comb direction, Hair clumping and Messy hair are for Short. Loose hair length, Parting, Swept back, Curl size and Frizz are for the others, and Tie height is for hair that is tied. 0 Short, 1 Afro, 2 Tight coils, 3 Ringlets, 4 Waves, 5 Bob, 6 Long and straight, 7 Locs, 8 Box braids, 9 Ponytail, 10 Bun, 11 Braid, 12 Two braids"
           },
           {"name": "Hair amount", "type": "number", "default": 1.0, "min": 0.0, "max": 1.5, "description": "Hair. 0 is bald"},
           {"name": "Length on top", "type": "number", "unit": "m", "default": 0.045, "min": 0.003, "max": 0.09, "description": "Hair"},
@@ -605,7 +621,7 @@
             "default": 1.0,
             "min": 0.2,
             "max": 1.8,
-            "description": "Hair. 1 is usual for the style"
+            "description": "Hair. 1 is usual for the style. For tied hair, it is the length after the tie"
           },
           {
             "name": "Parting",
@@ -642,6 +658,15 @@
             "min": -1.0,
             "max": 1.0,
             "description": "Hair. 0 is usual for the style"
+          },
+          {
+            "name": "Tie height",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": -1.0,
+            "max": 1.0,
+            "description": "Hair. 0 is usual for the style. -1 ties it at the nape, and 1 on top"
           },
           {
             "name": "Lash length",
