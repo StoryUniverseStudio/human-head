@@ -4,7 +4,7 @@ An adjustable person for Blender, from birth to 100, with a detailed head and a 
 
 ![Three invented people with different faces, skin and hair](images/preview.jpg)
 
-- **165 settings:** age from birth to 100, height, build, ancestry, face shape, skin, eyes, hair, expressions and speech
+- **164 settings:** age from birth to 100, height, build, ancestry, face shape, skin, eyes, hair, expressions and speech
 - **Everything is a separate part** that can be changed or replaced: body, eyes, brows, lashes, teeth, tongue and hair
 - **Three detail levels:** for 4K close-ups, normal shots and backgrounds
 - **CC0:** free for anything, with no credit needed
@@ -161,14 +161,14 @@ Most face and body settings run from -1 to 1, and 0 is average. Left and right a
 ## Limits
 
 - The average build is slim compared with many real people.
-- A baby stands like everyone else, because there's no rig yet.
+- It can't be posed, so a baby stands like everyone else. [Human figure](https://github.com/StoryUniverseStudio/human-figure) can.
 - At about 1 year, and again at about 7, the upper front teeth are missing or only just coming through, so the lower lip can't meet them on an "f".
 - The chest changes from a smooth shape to the adult one in one step at 18.
 - Children's height follows the WHO's medians, [from birth to 5](https://www.who.int/tools/child-growth-standards/standards/length-height-for-age) and [from 5 to 19](https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/height-for-age). Their head size, limb lengths, faces and tooth ages are our own estimates.
 - With mostly African shapes at about 20, an "f" can press the lower lip slightly into the teeth.
 - It doesn't lip-sync by itself. You set or animate the sounds.
 - Hair doesn't move with wind or motion. There are no cornrows or French braids yet.
-- It has a full body, but only the head has fine detail. There is no rig and there are no clothes. Fitting mesh gives a [plain surface](https://github.com/StoryUniverseStudio/human-body#fitting-mesh) for making them, but none have been tried on it yet.
+- It has a full body, but only the head has fine detail. There is no skeleton, which [Human figure](https://github.com/StoryUniverseStudio/human-figure) has, and there are no clothes. Fitting mesh gives a [plain surface](https://github.com/StoryUniverseStudio/human-body#fitting-mesh) for making them, but none have been tried on it yet.
 
 ## Where it comes from
 
@@ -206,6 +206,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.8.2:** uses Skin 1.1.0, Loose hair 1.2.0 and Tied hair 1.1.0. Nobody looks different. The readme points to [Human figure](https://github.com/StoryUniverseStudio/human-figure)
 - **1.8.1:** when a child says "f" or "v", the lower lip now meets the upper teeth. Nothing else changes. Also removes a wrong note about "m" at 1 to 2 years: the lips do close. Uses Human body 1.6.1
 - **1.8.0:** six more hairstyles: locs, box braids, a ponytail, a bun, a braid and two braids. Adds Tie height. People made with 1.7.0 stay the same. Uses Tied hair 1.0.0 and Loose hair 1.1.0
 - **1.7.0:** adds Hairstyle, with an afro, tight coils, ringlets, waves, a bob, and long straight hair. Short is still the starting style, and people made with 1.6.0 stay the same. Uses Loose hair 1.0.0
