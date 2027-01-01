@@ -123,7 +123,7 @@ They mix with smiles, frowns and raised brows.
 | Torso | Shoulder width, Chest, Underbust, Waist, Belly, Hips, Bottom, Torso length |
 | Bust | Bust size, Bust firmness, Bust height |
 | Limbs | Arm length, Leg length, Upper arm, Forearm, Thigh, Calf, Hand size, Foot size |
-| Expression | Blink left, Blink right, Look left, Look up, Smile left, Smile right, Lips apart, Jaw open, Brow up left, Brow up right, Frown, Worry |
+| Expression | Blink left, Blink right, Look left, Look up, Eyes together, Smile left, Smile right, Lips apart, Jaw open, Brow up left, Brow up right, Frown, Worry |
 | Speech | Pucker, Funnel, Wide lips, Press lips, Lower lip in, Tongue up, Tongue out |
 | Skin | Tone, Warmth, Redness, Shine, Pores, Blemishes, Skin pattern, Wrinkles, Lip creases |
 | Eyes | Eye spacing, Eye diameter, Pupil, Eye tone, Eye green, Veins, Eye width, Eye opening, Outer corner, Inner corner, Lid fold height, Lid fold depth, Lid fold angle, Inner fold, Eye bags |
@@ -206,6 +206,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.9.0:** adds Eyes together, which turns both eyes in for something near. It starts at 0, so people made with 1.8.2 stay the same
 - **1.8.2:** uses Skin 1.1.0, Loose hair 1.2.0 and Tied hair 1.1.0. Nobody looks different. The readme points to [Human figure](https://github.com/StoryUniverseStudio/human-figure)
 - **1.8.1:** when a child says "f" or "v", the lower lip now meets the upper teeth. Nothing else changes. Also removes a wrong note about "m" at 1 to 2 years: the lips do close. Uses Human body 1.6.1
 - **1.8.0:** six more hairstyles: locs, box braids, a ponytail, a bun, a braid and two braids. Adds Tie height. People made with 1.7.0 stay the same. Uses Tied hair 1.0.0 and Loose hair 1.1.0

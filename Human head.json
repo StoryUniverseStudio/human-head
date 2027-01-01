@@ -397,6 +397,17 @@
    "motion": true
   },
   {
+   "name": "Eyes together",
+   "as": "eyes_together",
+   "group": "Expression",
+   "default": 0.0,
+   "min": 0,
+   "max": 0.35,
+   "unit": "rad",
+   "about": "How far each eye turns in, for something near. 0 is far away",
+   "motion": true
+  },
+  {
    "name": "Smile left",
    "as": "smile_left",
    "group": "Expression",
@@ -2523,7 +2534,7 @@
    "turn": [
     "=-look_up",
     0,
-    "=look_left"
+    "=look_left-{s}*eyes_together"
    ],
    "settings": {
     "Detail": "=detail+1",
