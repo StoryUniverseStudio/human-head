@@ -1042,6 +1042,36 @@
    "about": "0 is usual for the style. 1 combs it straight back, with little parting"
   },
   {
+   "name": "Tucked left",
+   "as": "tucked_left",
+   "default": 0.0,
+   "min": 0,
+   "max": 1,
+   "unit": "share",
+   "group": "Hair",
+   "about": "How much of the loose hair at the front is tucked behind the person's own left ear. Under 1, some locks are left loose"
+  },
+  {
+   "name": "Tucked right",
+   "as": "tucked_right",
+   "default": 0.0,
+   "min": 0,
+   "max": 1,
+   "unit": "share",
+   "group": "Hair",
+   "about": "How much of the loose hair at the front is tucked behind the person's own right ear. Under 1, some locks are left loose"
+  },
+  {
+   "name": "Behind the shoulders",
+   "as": "behind_the_shoulders",
+   "default": 0.0,
+   "min": 0,
+   "max": 1,
+   "unit": "share",
+   "group": "Hair",
+   "about": "How much long loose hair lies down the back and stays there when they lean. Hair at the front needs tucking too"
+  },
+  {
    "name": "Curl size",
    "as": "curl_size",
    "default": 1.0,
@@ -2737,7 +2767,10 @@
     "Hairline": "=hairline",
     "Temples": "=temples_hair",
     "Locs": "=is_rope",
-    "Plaited": "=is_box"
+    "Plaited": "=is_box",
+    "Tucked left": "=tucked_left",
+    "Tucked right": "=tucked_right",
+    "Behind the shoulders": "=behind_the_shoulders"
    },
    "materials": {
     "Hair": "Hair"

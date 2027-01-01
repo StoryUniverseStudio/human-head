@@ -58,7 +58,7 @@ If you set a Height, people also get shorter with age.
 Hairstyle is 0 for Short, 1 for Afro, 2 for Tight coils, 3 for Ringlets, 4 for Waves, 5 for Bob, 6 for Long and straight, 7 for Locs, 8 for Box braids, 9 for Ponytail, 10 for Bun, 11 for Braid, and 12 for Two braids. Every style works at every age, and with any hair colour.
 
 - **Short** uses Length on top, Length at the sides, Comb direction, Hair clumping and Messy hair.
-- **Untied styles** use Loose hair length, Parting, Swept back, Curl size and Frizz.
+- **Untied styles** use Loose hair length, Parting, Swept back, Curl size and Frizz. Tucked left, Tucked right and Behind the shoulders keep long hair off the face.
 - **Tied styles** use Tie height, Loose hair length for what comes after the tie, and Frizz for how messy it is. Parting moves the line between two braids.
 
 Loose hair rests on the shoulders. To rest it on clothes too, choose them under Clothes in the modifier of the loose hair or tied hair piece.
@@ -127,7 +127,7 @@ They mix with smiles, frowns and raised brows.
 | Speech | Pucker, Funnel, Wide lips, Press lips, Lower lip in, Tongue up, Tongue out |
 | Skin | Tone, Warmth, Redness, Shine, Pores, Blemishes, Skin pattern, Wrinkles, Lip creases |
 | Eyes | Eye spacing, Eye diameter, Pupil, Eye tone, Eye green, Veins, Eye width, Eye opening, Outer corner, Inner corner, Lid fold height, Lid fold depth, Lid fold angle, Inner fold, Eye bags |
-| Hair | Hair tone, Hair redness, Grey hair, Hairstyle, Hair amount, Length on top, Length at the sides, Hair volume, Comb direction, Hairline, Temples hair, Hair clumping, Messy hair, Loose hair length, Parting, Swept back, Curl size, Frizz, Tie height |
+| Hair | Hair tone, Hair redness, Grey hair, Hairstyle, Hair amount, Length on top, Length at the sides, Hair volume, Comb direction, Hairline, Temples hair, Hair clumping, Messy hair, Loose hair length, Parting, Swept back, Tucked left, Tucked right, Behind the shoulders, Curl size, Frizz, Tie height |
 | Brows and lashes | Brow hairs, Brow thickness, Brow arch, Lash length |
 | Teeth | Whiteness, Crooked teeth |
 | Head | Head width, Head height, Head depth, Fullness, Oval, Round, Square, Rectangular, Triangular, Inverted triangular, Diamond |
@@ -206,6 +206,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.11.0:** loose hair can be tucked behind either ear and behind the shoulders. Uses Loose hair 1.4.0. Nobody looks different until it's turned on
 - **1.10.0:** long loose hair can rest on a desk, when a recipe puts one there. Uses Loose hair 1.3.0. Nobody looks different
 - **1.9.0:** adds Eyes together, which turns both eyes in for something near. It starts at 0, so people made with 1.8.2 stay the same
 - **1.8.2:** uses Skin 1.1.0, Loose hair 1.2.0 and Tied hair 1.1.0. Nobody looks different. The readme points to [Human figure](https://github.com/StoryUniverseStudio/human-figure)
