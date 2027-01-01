@@ -206,6 +206,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.10.0:** long loose hair can rest on a desk, when a recipe puts one there. Uses Loose hair 1.3.0. Nobody looks different
 - **1.9.0:** adds Eyes together, which turns both eyes in for something near. It starts at 0, so people made with 1.8.2 stay the same
 - **1.8.2:** uses Skin 1.1.0, Loose hair 1.2.0 and Tied hair 1.1.0. Nobody looks different. The readme points to [Human figure](https://github.com/StoryUniverseStudio/human-figure)
 - **1.8.1:** when a child says "f" or "v", the lower lip now meets the upper teeth. Nothing else changes. Also removes a wrong note about "m" at 1 to 2 years: the lips do close. Uses Human body 1.6.1
